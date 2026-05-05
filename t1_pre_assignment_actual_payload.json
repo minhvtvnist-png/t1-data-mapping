@@ -1,0 +1,352 @@
+{
+  "cycleId": "CYCLE_FIN2026_PIV",
+  "scenarios": [
+    {
+      "scenarioId": "SC_ACTUAL_PTSP_001",
+      "scenarioName": "Phân công thực tế từ dữ liệu PTSP/Jira",
+      "assignments": [
+        {
+          "taskId": "TSK_001",
+          "resourceId": "EMP_030",
+          "allocatedHours": 16,
+          "startDate": "2025-12-26T09:39:00Z"
+        },
+        {
+          "taskId": "TSK_002",
+          "resourceId": "EMP_030",
+          "allocatedHours": 16,
+          "startDate": "2025-12-26T09:40:00Z"
+        },
+        {
+          "taskId": "TSK_003",
+          "resourceId": "EMP_030",
+          "allocatedHours": 8,
+          "startDate": "2025-12-26T09:41:00Z"
+        },
+        {
+          "taskId": "TSK_004",
+          "resourceId": "EMP_030",
+          "allocatedHours": 16,
+          "startDate": "2026-01-06T09:33:00Z"
+        },
+        {
+          "taskId": "TSK_005",
+          "resourceId": "EMP_030",
+          "allocatedHours": 16,
+          "startDate": "2026-01-06T09:35:00Z"
+        },
+        {
+          "taskId": "TSK_006",
+          "resourceId": "EMP_030",
+          "allocatedHours": 16,
+          "startDate": "2026-01-06T09:41:00Z"
+        },
+        {
+          "taskId": "TSK_007",
+          "resourceId": "EMP_030",
+          "allocatedHours": 16,
+          "startDate": "2026-01-06T09:44:00Z"
+        },
+        {
+          "taskId": "TSK_008",
+          "resourceId": "EMP_030",
+          "allocatedHours": 16,
+          "startDate": "2026-01-06T09:44:00Z"
+        },
+        {
+          "taskId": "TSK_009",
+          "resourceId": "EMP_030",
+          "allocatedHours": 16,
+          "startDate": "2026-01-06T09:49:00Z"
+        },
+        {
+          "taskId": "TSK_010",
+          "resourceId": "EMP_030",
+          "allocatedHours": 16,
+          "startDate": "2026-01-06T09:51:00Z"
+        },
+        {
+          "taskId": "TSK_011",
+          "resourceId": "EMP_030",
+          "allocatedHours": 8,
+          "startDate": "2026-01-07T10:30:00Z"
+        },
+        {
+          "taskId": "TSK_012",
+          "resourceId": "EMP_030",
+          "allocatedHours": 8,
+          "startDate": "2026-01-07T11:07:00Z"
+        },
+        {
+          "taskId": "TSK_013",
+          "resourceId": "EMP_030",
+          "allocatedHours": 8,
+          "startDate": "2025-08-18T13:53:00Z"
+        },
+        {
+          "taskId": "TSK_014",
+          "resourceId": "EMP_030",
+          "allocatedHours": 32,
+          "startDate": "2025-12-25T10:03:00Z"
+        },
+        {
+          "taskId": "TSK_015",
+          "resourceId": "EMP_030",
+          "allocatedHours": 16,
+          "startDate": "2025-12-30T16:12:00Z"
+        },
+        {
+          "taskId": "TSK_016",
+          "resourceId": "EMP_030",
+          "allocatedHours": 32,
+          "startDate": "2026-01-12T16:47:00Z"
+        },
+        {
+          "taskId": "TSK_017",
+          "resourceId": "EMP_030",
+          "allocatedHours": 32,
+          "startDate": "2026-01-12T16:51:00Z"
+        },
+        {
+          "taskId": "TSK_018",
+          "resourceId": "EMP_030",
+          "allocatedHours": 32,
+          "startDate": "2026-01-14T10:04:00Z"
+        },
+        {
+          "taskId": "TSK_019",
+          "resourceId": "EMP_030",
+          "allocatedHours": 32,
+          "startDate": "2026-01-15T14:17:00Z"
+        },
+        {
+          "taskId": "TSK_020",
+          "resourceId": "EMP_030",
+          "allocatedHours": 32,
+          "startDate": "2026-01-19T09:16:00Z"
+        },
+        {
+          "taskId": "TSK_021",
+          "resourceId": "EMP_030",
+          "allocatedHours": 32,
+          "startDate": "2026-01-21T15:49:00Z"
+        },
+        {
+          "taskId": "TSK_022",
+          "resourceId": "EMP_030",
+          "allocatedHours": 32,
+          "startDate": "2026-01-27T14:58:00Z"
+        },
+        {
+          "taskId": "TSK_023",
+          "resourceId": "EMP_030",
+          "allocatedHours": 16,
+          "startDate": "2026-01-27T14:59:00Z"
+        },
+        {
+          "taskId": "TSK_024",
+          "resourceId": "EMP_030",
+          "allocatedHours": 16,
+          "startDate": "2026-01-27T15:21:00Z"
+        },
+        {
+          "taskId": "TSK_025",
+          "resourceId": "EMP_030",
+          "allocatedHours": 16,
+          "startDate": "2026-01-27T15:23:00Z"
+        },
+        {
+          "taskId": "TSK_026",
+          "resourceId": "EMP_030",
+          "allocatedHours": 16,
+          "startDate": "2026-01-27T15:29:00Z"
+        },
+        {
+          "taskId": "TSK_027",
+          "resourceId": "EMP_030",
+          "allocatedHours": 16,
+          "startDate": "2026-01-27T15:53:00Z"
+        },
+        {
+          "taskId": "TSK_028",
+          "resourceId": "EMP_030",
+          "allocatedHours": 16,
+          "startDate": "2026-01-27T15:53:00Z"
+        },
+        {
+          "taskId": "TSK_029",
+          "resourceId": "EMP_030",
+          "allocatedHours": 16,
+          "startDate": "2026-01-28T09:57:00Z"
+        },
+        {
+          "taskId": "TSK_030",
+          "resourceId": "EMP_030",
+          "allocatedHours": 32,
+          "startDate": "2025-12-29T15:00:00Z"
+        },
+        {
+          "taskId": "TSK_031",
+          "resourceId": "EMP_030",
+          "allocatedHours": 16,
+          "startDate": "2025-12-31T16:13:00Z"
+        },
+        {
+          "taskId": "TSK_032",
+          "resourceId": "EMP_030",
+          "allocatedHours": 8,
+          "startDate": "2026-01-08T11:50:00Z"
+        },
+        {
+          "taskId": "TSK_033",
+          "resourceId": "EMP_030",
+          "allocatedHours": 16,
+          "startDate": "2026-01-08T11:34:00Z"
+        },
+        {
+          "taskId": "TSK_034",
+          "resourceId": "EMP_030",
+          "allocatedHours": 32,
+          "startDate": "2026-01-06T16:06:00Z"
+        },
+        {
+          "taskId": "TSK_035",
+          "resourceId": "EMP_030",
+          "allocatedHours": 32,
+          "startDate": "2025-12-24T10:29:00Z"
+        },
+        {
+          "taskId": "TSK_036",
+          "resourceId": "EMP_030",
+          "allocatedHours": 16,
+          "startDate": "2026-02-03T09:56:00Z"
+        },
+        {
+          "taskId": "TSK_037",
+          "resourceId": "EMP_030",
+          "allocatedHours": 16,
+          "startDate": "2026-02-03T13:55:00Z"
+        },
+        {
+          "taskId": "TSK_038",
+          "resourceId": "EMP_030",
+          "allocatedHours": 16,
+          "startDate": "2026-02-03T14:33:00Z"
+        },
+        {
+          "taskId": "TSK_039",
+          "resourceId": "EMP_030",
+          "allocatedHours": 32,
+          "startDate": "2026-02-25T10:09:00Z"
+        },
+        {
+          "taskId": "TSK_040",
+          "resourceId": "EMP_030",
+          "allocatedHours": 16,
+          "startDate": "2026-02-25T10:12:00Z"
+        },
+        {
+          "taskId": "TSK_041",
+          "resourceId": "EMP_030",
+          "allocatedHours": 32,
+          "startDate": "2026-02-25T10:20:00Z"
+        },
+        {
+          "taskId": "TSK_042",
+          "resourceId": "EMP_030",
+          "allocatedHours": 32,
+          "startDate": "2026-02-25T10:25:00Z"
+        },
+        {
+          "taskId": "TSK_043",
+          "resourceId": "EMP_030",
+          "allocatedHours": 16,
+          "startDate": "2026-03-11T16:32:00Z"
+        },
+        {
+          "taskId": "TSK_044",
+          "resourceId": "EMP_030",
+          "allocatedHours": 32,
+          "startDate": "2025-12-26T08:43:00Z"
+        },
+        {
+          "taskId": "TSK_045",
+          "resourceId": "EMP_030",
+          "allocatedHours": 32,
+          "startDate": "2025-12-29T15:09:00Z"
+        },
+        {
+          "taskId": "TSK_046",
+          "resourceId": "EMP_030",
+          "allocatedHours": 32,
+          "startDate": "2025-12-30T16:16:00Z"
+        },
+        {
+          "taskId": "TSK_047",
+          "resourceId": "EMP_030",
+          "allocatedHours": 32,
+          "startDate": "2025-12-31T17:03:00Z"
+        },
+        {
+          "taskId": "TSK_048",
+          "resourceId": "EMP_030",
+          "allocatedHours": 32,
+          "startDate": "2026-01-05T18:32:00Z"
+        },
+        {
+          "taskId": "TSK_049",
+          "resourceId": "EMP_030",
+          "allocatedHours": 32,
+          "startDate": "2026-01-08T14:59:00Z"
+        },
+        {
+          "taskId": "TSK_050",
+          "resourceId": "EMP_030",
+          "allocatedHours": 32,
+          "startDate": "2026-01-08T15:56:00Z"
+        },
+        {
+          "taskId": "TSK_051",
+          "resourceId": "EMP_030",
+          "allocatedHours": 32,
+          "startDate": "2026-01-09T14:10:00Z"
+        },
+        {
+          "taskId": "TSK_052",
+          "resourceId": "EMP_030",
+          "allocatedHours": 16,
+          "startDate": "2026-01-10T14:58:00Z"
+        },
+        {
+          "taskId": "TSK_053",
+          "resourceId": "EMP_030",
+          "allocatedHours": 32,
+          "startDate": "2026-01-12T10:05:00Z"
+        },
+        {
+          "taskId": "TSK_054",
+          "resourceId": "EMP_030",
+          "allocatedHours": 32,
+          "startDate": "2026-01-12T16:06:00Z"
+        },
+        {
+          "taskId": "TSK_055",
+          "resourceId": "EMP_030",
+          "allocatedHours": 32,
+          "startDate": "2026-01-20T10:48:00Z"
+        },
+        {
+          "taskId": "TSK_056",
+          "resourceId": "EMP_030",
+          "allocatedHours": 16,
+          "startDate": "2026-01-22T10:55:00Z"
+        }
+      ]
+    }
+  ],
+  "simulationOptions": {
+    "simulationDepth": 5,
+    "includeRiskAnalysis": true,
+    "monteCarloIterations": 1000
+  }
+}

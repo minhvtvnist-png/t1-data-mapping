@@ -1,0 +1,1322 @@
+{
+  "cycleId": "CYCLE_FIN2026_PIV",
+  "tasks": [
+    {
+      "taskCode": "FIN2026PIV-12",
+      "taskName": "[C.1.2][VNPTLoyalty] Nâng cấp tính năng phục vụ người dùng CMS",
+      "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | Sprint: Sprint 1 (05/01 - 09/01) | KPI Labels: 2026.01.Golive | Reporter: Nguyễn Thế Mạnh | Created: 12/26/2025 9:39 | TTU: Tổng, Hoàn thành",
+      "estimatedHours": 16,
+      "deadline": "2026-01-15T23:59:59Z",
+      "priority": "HIGH",
+      "dependencies": [],
+      "requiredSkills": [
+        "SOFTWARE_DEVELOPMENT",
+        "PROGRAMMING",
+        "PTSP_DOMAIN",
+        "CMS",
+        "FEATURE_ENHANCEMENT",
+        "ADMIN_MODULE"
+      ],
+      "kpiImpacts": [
+        {
+          "kpiCode": "KPI_2026_01_GOLIVE",
+          "weight": 0.05
+        }
+      ]
+    },
+    {
+      "taskCode": "FIN2026PIV-13",
+      "taskName": "[C.1.2] Triển khai các chương trình theo chính sách 2026",
+      "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | Sprint: Sprint 1 (05/01 - 09/01) | KPI Labels: 2026.01.Trienkhai | Reporter: Nguyễn Thế Mạnh | Created: 12/26/2025 9:40 | TTU: Tổng, Hoàn thành",
+      "estimatedHours": 16,
+      "deadline": "2026-01-08T23:59:59Z",
+      "priority": "HIGH",
+      "dependencies": [],
+      "requiredSkills": [
+        "SOFTWARE_DEVELOPMENT",
+        "PROGRAMMING",
+        "PTSP_DOMAIN",
+        "DEPLOYMENT"
+      ],
+      "kpiImpacts": [
+        {
+          "kpiCode": "KPI_2026_01_TRIENKHAI",
+          "weight": 0.2
+        }
+      ]
+    },
+    {
+      "taskCode": "FIN2026PIV-14",
+      "taskName": "[C.1.1] Xây dựng phân hệ hợp nhất điểm Loyalty giữa các điểm chạm",
+      "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: PM.Confirm | KPI Labels: 2026.03.Trienkhai | Reporter: Nguyễn Thế Mạnh | Created: 12/26/2025 9:41 | TTU: Tổng, Đang thực hiện",
+      "estimatedHours": 8,
+      "deadline": "2027-04-30T23:59:59Z",
+      "priority": "MEDIUM",
+      "dependencies": [],
+      "requiredSkills": [
+        "SOFTWARE_DEVELOPMENT",
+        "PROGRAMMING",
+        "PTSP_DOMAIN",
+        "API_INTEGRATION"
+      ],
+      "kpiImpacts": [
+        {
+          "kpiCode": "KPI_2026_03_TRIENKHAI",
+          "weight": 0.142857
+        }
+      ]
+    },
+    {
+      "taskCode": "FIN2026PIV-27",
+      "taskName": "[C.1.2][VNPTLoyalty] Nâng cấp tính năng cập nhật trạng thái ưu đãi - Bổ sung chức năng hủy ưu đãi, hoàn điểm",
+      "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | Sprint: Sprint 1 (05/01 - 09/01) | KPI Labels: 2026.01.Golive | Reporter: Nguyễn Thế Mạnh | Created: 1/6/2026 9:33 | TTU: Tổng, Hoàn thành",
+      "estimatedHours": 16,
+      "deadline": "2026-01-16T23:59:59Z",
+      "priority": "HIGH",
+      "dependencies": [],
+      "requiredSkills": [
+        "SOFTWARE_DEVELOPMENT",
+        "PROGRAMMING",
+        "PTSP_DOMAIN",
+        "FEATURE_ENHANCEMENT",
+        "ADMIN_MODULE"
+      ],
+      "kpiImpacts": [
+        {
+          "kpiCode": "KPI_2026_01_GOLIVE",
+          "weight": 0.05
+        }
+      ]
+    },
+    {
+      "taskCode": "FIN2026PIV-28",
+      "taskName": "[C.1.2][VNPTLoyalty] Xây dựng giao diện pre-login trên MyVNPT",
+      "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: In Progress | KPI Labels: 2026.03.Golive | Reporter: Nguyễn Thế Mạnh | Created: 1/6/2026 9:35 | TTU: Tổng, Đang thực hiện",
+      "estimatedHours": 16,
+      "deadline": "2026-03-31T23:59:59Z",
+      "priority": "HIGH",
+      "dependencies": [],
+      "requiredSkills": [
+        "SOFTWARE_DEVELOPMENT",
+        "PROGRAMMING",
+        "PTSP_DOMAIN",
+        "MYVNPT",
+        "UI_UX_DESIGN",
+        "ADMIN_MODULE"
+      ],
+      "kpiImpacts": [
+        {
+          "kpiCode": "KPI_2026_03_GOLIVE",
+          "weight": 0.111111
+        }
+      ]
+    },
+    {
+      "taskCode": "FIN2026PIV-29",
+      "taskName": "[C.1.2][VNPTLoyalty] Kiểm tra SMS, nhiều KH báo không nhận được SMS khi lấy trên app",
+      "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.01.Golive | Reporter: Nguyễn Thế Mạnh | Created: 1/6/2026 9:41 | TTU: Tổng, Hoàn thành",
+      "estimatedHours": 16,
+      "deadline": "2026-01-15T23:59:59Z",
+      "priority": "HIGH",
+      "dependencies": [],
+      "requiredSkills": [
+        "SOFTWARE_DEVELOPMENT",
+        "PROGRAMMING",
+        "PTSP_DOMAIN",
+        "ADMIN_MODULE"
+      ],
+      "kpiImpacts": [
+        {
+          "kpiCode": "KPI_2026_01_GOLIVE",
+          "weight": 0.05
+        }
+      ]
+    },
+    {
+      "taskCode": "FIN2026PIV-30",
+      "taskName": "[C.1.2][VNPTLoyalty] SMS cú pháp đăng ký nhận mã miễn phí chỉ áp dụng GOLF/PC/ CHECKIN gửi 9898",
+      "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.01.Golive | Reporter: Nguyễn Thế Mạnh | Created: 1/6/2026 9:44 | TTU: Tổng, Hoàn thành",
+      "estimatedHours": 16,
+      "deadline": "2026-01-15T23:59:59Z",
+      "priority": "HIGH",
+      "dependencies": [],
+      "requiredSkills": [
+        "SOFTWARE_DEVELOPMENT",
+        "PROGRAMMING",
+        "PTSP_DOMAIN",
+        "ADMIN_MODULE"
+      ],
+      "kpiImpacts": [
+        {
+          "kpiCode": "KPI_2026_01_GOLIVE",
+          "weight": 0.05
+        }
+      ]
+    },
+    {
+      "taskCode": "FIN2026PIV-31",
+      "taskName": "[C.1.2][VNPTLoyalty] Map lại các chương trình theo tài khoản phân quyền",
+      "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.01.Golive | Reporter: Nguyễn Thế Mạnh | Created: 1/6/2026 9:44 | TTU: Tổng, Hoàn thành",
+      "estimatedHours": 16,
+      "deadline": "2026-01-16T23:59:59Z",
+      "priority": "HIGH",
+      "dependencies": [],
+      "requiredSkills": [
+        "SOFTWARE_DEVELOPMENT",
+        "PROGRAMMING",
+        "PTSP_DOMAIN",
+        "ADMIN_MODULE"
+      ],
+      "kpiImpacts": [
+        {
+          "kpiCode": "KPI_2026_01_GOLIVE",
+          "weight": 0.05
+        }
+      ]
+    },
+    {
+      "taskCode": "FIN2026PIV-33",
+      "taskName": "[C.1.2][VNPTLoyalty] Tối ưu lại các trường thông tin cấu hình trong CMS",
+      "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.03.Golive | Reporter: Nguyễn Thế Mạnh | Created: 1/6/2026 9:49 | TTU: Tổng, Hoàn thành",
+      "estimatedHours": 16,
+      "deadline": "2026-03-31T23:59:59Z",
+      "priority": "HIGH",
+      "dependencies": [],
+      "requiredSkills": [
+        "SOFTWARE_DEVELOPMENT",
+        "PROGRAMMING",
+        "PTSP_DOMAIN",
+        "CMS",
+        "ADMIN_MODULE"
+      ],
+      "kpiImpacts": [
+        {
+          "kpiCode": "KPI_2026_03_GOLIVE",
+          "weight": 0.111111
+        }
+      ]
+    },
+    {
+      "taskCode": "FIN2026PIV-34",
+      "taskName": "[C.1.2][VNPTLoyalty] Lựa chọn cho phép hiển thị \"quà còn trong kho\" theo hướng optional",
+      "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.02.Trienkhai, 2026.03.Golive | Reporter: Nguyễn Thế Mạnh | Created: 1/6/2026 9:51 | TTU: Tổng, Hoàn thành",
+      "estimatedHours": 16,
+      "deadline": "2026-03-10T23:59:59Z",
+      "priority": "HIGH",
+      "dependencies": [],
+      "requiredSkills": [
+        "SOFTWARE_DEVELOPMENT",
+        "PROGRAMMING",
+        "PTSP_DOMAIN",
+        "ADMIN_MODULE"
+      ],
+      "kpiImpacts": [
+        {
+          "kpiCode": "KPI_2026_02_TRIENKHAI",
+          "weight": 0.25
+        },
+        {
+          "kpiCode": "KPI_2026_03_GOLIVE",
+          "weight": 0.111111
+        }
+      ]
+    },
+    {
+      "taskCode": "FIN2026PIV-37",
+      "taskName": "[C.1]  Turnning màn hình thông tin ngày xét hạng kế tiếp trên MyVNPT, thay đổi định dạng ngày tháng",
+      "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.01.Phatsinh | Reporter: Nguyễn Thế Mạnh | Created: 1/7/2026 10:30 | TTU: Tổng, Hoàn thành",
+      "estimatedHours": 8,
+      "deadline": "2026-01-15T23:59:59Z",
+      "priority": "MEDIUM",
+      "dependencies": [],
+      "requiredSkills": [
+        "SOFTWARE_DEVELOPMENT",
+        "PROGRAMMING",
+        "PTSP_DOMAIN",
+        "MYVNPT"
+      ],
+      "kpiImpacts": [
+        {
+          "kpiCode": "KPI_2026_01_PHATSINH",
+          "weight": 0.043478
+        }
+      ]
+    },
+    {
+      "taskCode": "FIN2026PIV-38",
+      "taskName": "[C.1]  Tối ưu logic xử lý Core Loyalty",
+      "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.01.Phatsinh | Reporter: Nguyễn Thế Mạnh | Created: 1/7/2026 11:07 | TTU: Tổng, Hoàn thành",
+      "estimatedHours": 8,
+      "deadline": "2026-01-15T23:59:59Z",
+      "priority": "MEDIUM",
+      "dependencies": [],
+      "requiredSkills": [
+        "SOFTWARE_DEVELOPMENT",
+        "PROGRAMMING",
+        "PTSP_DOMAIN"
+      ],
+      "kpiImpacts": [
+        {
+          "kpiCode": "KPI_2026_01_PHATSINH",
+          "weight": 0.043478
+        }
+      ]
+    },
+    {
+      "taskCode": "FIN2026PIV-46",
+      "taskName": "[BSS_LOYALTY] Dựng mới Công cụ thêm mã dịch vụ, mã thanh toán trên CMS",
+      "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.02.Golive | Reporter: Trần Thị Hương Giang | Created: 8/18/2025 13:53 | TTU: Tổng, Hoàn thành",
+      "estimatedHours": 8,
+      "deadline": "2026-03-03T23:59:59Z",
+      "priority": "MEDIUM",
+      "dependencies": [],
+      "requiredSkills": [
+        "SOFTWARE_DEVELOPMENT",
+        "PROGRAMMING",
+        "PTSP_DOMAIN",
+        "CMS"
+      ],
+      "kpiImpacts": [
+        {
+          "kpiCode": "KPI_2026_02_GOLIVE",
+          "weight": 0.055556
+        }
+      ]
+    },
+    {
+      "taskCode": "FIN2026PIV-47",
+      "taskName": "[BSS_LOYALTY] Nâng cấp tiến trình chạy các báo cáo: BC01, BC02, BC42",
+      "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.01.Trienkhai, 2026.02.Golive | Reporter: Nguyễn Thế Mạnh | Created: 12/25/2025 10:03 | TTU: Tổng, Hoàn thành",
+      "estimatedHours": 32,
+      "deadline": "2026-02-10T23:59:59Z",
+      "priority": "HIGH",
+      "dependencies": [],
+      "requiredSkills": [
+        "SOFTWARE_DEVELOPMENT",
+        "PROGRAMMING",
+        "PTSP_DOMAIN",
+        "FEATURE_ENHANCEMENT"
+      ],
+      "kpiImpacts": [
+        {
+          "kpiCode": "KPI_2026_01_TRIENKHAI",
+          "weight": 0.2
+        },
+        {
+          "kpiCode": "KPI_2026_02_GOLIVE",
+          "weight": 0.055556
+        }
+      ]
+    },
+    {
+      "taskCode": "FIN2026PIV-48",
+      "taskName": "[C.1] BSS_LOYALTY_ Nâng cấp tiến trình chạy các báo cáo BC02, BC01",
+      "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2025.12.TrienKhai, 2026.02.Golive | Reporter: Nguyễn Thế Mạnh | Created: 12/30/2025 16:12 | TTU: Tổng, Hoàn thành",
+      "estimatedHours": 16,
+      "deadline": "2026-02-26T23:59:59Z",
+      "priority": "HIGH",
+      "dependencies": [],
+      "requiredSkills": [
+        "SOFTWARE_DEVELOPMENT",
+        "PROGRAMMING",
+        "PTSP_DOMAIN",
+        "FEATURE_ENHANCEMENT"
+      ],
+      "kpiImpacts": [
+        {
+          "kpiCode": "KPI_2025_12_TRIENKHAI",
+          "weight": 1.0
+        },
+        {
+          "kpiCode": "KPI_2026_02_GOLIVE",
+          "weight": 0.055556
+        }
+      ]
+    },
+    {
+      "taskCode": "FIN2026PIV-55",
+      "taskName": "[C.1] Triển khai chương trình tết 2026 cho Vinaphone Plus trên điểm chạm MyVNPT",
+      "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.01.Phatsinh, 2026.02.Golive | Reporter: Nguyễn Thế Mạnh | Created: 1/12/2026 16:47 | TTU: Tổng, Hoàn thành",
+      "estimatedHours": 32,
+      "deadline": "2026-02-09T23:59:59Z",
+      "priority": "HIGH",
+      "dependencies": [],
+      "requiredSkills": [
+        "SOFTWARE_DEVELOPMENT",
+        "PROGRAMMING",
+        "PTSP_DOMAIN",
+        "MYVNPT",
+        "DEPLOYMENT"
+      ],
+      "kpiImpacts": [
+        {
+          "kpiCode": "KPI_2026_01_PHATSINH",
+          "weight": 0.043478
+        },
+        {
+          "kpiCode": "KPI_2026_02_GOLIVE",
+          "weight": 0.055556
+        }
+      ]
+    },
+    {
+      "taskCode": "FIN2026PIV-56",
+      "taskName": "[C.1] Nâng cấp công cụ quản lý điểm hội viên:",
+      "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.01.Golive, 2026.01.Phatsinh | Reporter: Trần Thị Hương Giang | Created: 1/12/2026 16:51 | TTU: Tổng, Hoàn thành",
+      "estimatedHours": 32,
+      "deadline": "2026-01-29T23:59:59Z",
+      "priority": "HIGH",
+      "dependencies": [],
+      "requiredSkills": [
+        "SOFTWARE_DEVELOPMENT",
+        "PROGRAMMING",
+        "PTSP_DOMAIN",
+        "FEATURE_ENHANCEMENT"
+      ],
+      "kpiImpacts": [
+        {
+          "kpiCode": "KPI_2026_01_GOLIVE",
+          "weight": 0.05
+        },
+        {
+          "kpiCode": "KPI_2026_01_PHATSINH",
+          "weight": 0.043478
+        }
+      ]
+    },
+    {
+      "taskCode": "FIN2026PIV-60",
+      "taskName": "[C.1] Nâng cấp lấy thông tin expireDate từ RewardHub về Loyalty",
+      "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.01.Golive, 2026.01.Phatsinh | Reporter: Trần Thị Hương Giang | Created: 1/14/2026 10:04 | TTU: Tổng, Hoàn thành",
+      "estimatedHours": 32,
+      "deadline": "2026-01-29T23:59:59Z",
+      "priority": "HIGH",
+      "dependencies": [],
+      "requiredSkills": [
+        "SOFTWARE_DEVELOPMENT",
+        "PROGRAMMING",
+        "PTSP_DOMAIN",
+        "FEATURE_ENHANCEMENT"
+      ],
+      "kpiImpacts": [
+        {
+          "kpiCode": "KPI_2026_01_GOLIVE",
+          "weight": 0.05
+        },
+        {
+          "kpiCode": "KPI_2026_01_PHATSINH",
+          "weight": 0.043478
+        }
+      ]
+    },
+    {
+      "taskCode": "FIN2026PIV-64",
+      "taskName": "[C.1] Nâng cấp Logic tổng hợp dữ liệu cước theo tháng của hội viên",
+      "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.01.Phatsinh, 2026.02.Golive | Reporter: Nguyễn Thế Mạnh | Created: 1/15/2026 14:17 | TTU: Tổng, Hoàn thành",
+      "estimatedHours": 32,
+      "deadline": "2026-02-26T23:59:59Z",
+      "priority": "HIGH",
+      "dependencies": [],
+      "requiredSkills": [
+        "SOFTWARE_DEVELOPMENT",
+        "PROGRAMMING",
+        "PTSP_DOMAIN",
+        "FEATURE_ENHANCEMENT"
+      ],
+      "kpiImpacts": [
+        {
+          "kpiCode": "KPI_2026_01_PHATSINH",
+          "weight": 0.043478
+        },
+        {
+          "kpiCode": "KPI_2026_02_GOLIVE",
+          "weight": 0.055556
+        }
+      ]
+    },
+    {
+      "taskCode": "FIN2026PIV-69",
+      "taskName": "[C.1] Nâng cấp báo cáo 27, 43",
+      "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.01.Phatsinh, 2026.02.Golive | Reporter: Nguyễn Thế Mạnh | Created: 1/19/2026 9:16 | TTU: Tổng, Hoàn thành",
+      "estimatedHours": 32,
+      "deadline": "2026-02-26T23:59:59Z",
+      "priority": "HIGH",
+      "dependencies": [],
+      "requiredSkills": [
+        "SOFTWARE_DEVELOPMENT",
+        "PROGRAMMING",
+        "PTSP_DOMAIN",
+        "FEATURE_ENHANCEMENT"
+      ],
+      "kpiImpacts": [
+        {
+          "kpiCode": "KPI_2026_01_PHATSINH",
+          "weight": 0.043478
+        },
+        {
+          "kpiCode": "KPI_2026_02_GOLIVE",
+          "weight": 0.055556
+        }
+      ]
+    },
+    {
+      "taskCode": "FIN2026PIV-73",
+      "taskName": "[C.1] Nâng cấp API lấy danh sách lịch sử tích điểm API loyaltyManagement/programMember/transactionHistory",
+      "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.01.Phatsinh, 2026.02.Golive | Reporter: Nguyễn Thế Mạnh | Created: 1/21/2026 15:49 | TTU: Tổng, Hoàn thành",
+      "estimatedHours": 32,
+      "deadline": "2026-02-10T23:59:59Z",
+      "priority": "HIGH",
+      "dependencies": [],
+      "requiredSkills": [
+        "SOFTWARE_DEVELOPMENT",
+        "PROGRAMMING",
+        "PTSP_DOMAIN",
+        "API_INTEGRATION",
+        "FEATURE_ENHANCEMENT"
+      ],
+      "kpiImpacts": [
+        {
+          "kpiCode": "KPI_2026_01_PHATSINH",
+          "weight": 0.043478
+        },
+        {
+          "kpiCode": "KPI_2026_02_GOLIVE",
+          "weight": 0.055556
+        }
+      ]
+    },
+    {
+      "taskCode": "FIN2026PIV-84",
+      "taskName": "[C.1] Nâng cấp API issueRewardWithDelivery: làm rõ mã lỗi, action sau khi có mã lỗi hết quà. Nâng cấp câu lệnh kiểm tra điều kiện GROUP_CAMPAIGN_DETAIL",
+      "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.01.Phatsinh, 2026.02.Golive | Reporter: Nguyễn Thế Mạnh | Created: 1/27/2026 14:58 | TTU: Tổng, Hoàn thành",
+      "estimatedHours": 32,
+      "deadline": "2026-02-10T23:59:59Z",
+      "priority": "HIGH",
+      "dependencies": [],
+      "requiredSkills": [
+        "SOFTWARE_DEVELOPMENT",
+        "PROGRAMMING",
+        "PTSP_DOMAIN",
+        "API_INTEGRATION",
+        "FEATURE_ENHANCEMENT"
+      ],
+      "kpiImpacts": [
+        {
+          "kpiCode": "KPI_2026_01_PHATSINH",
+          "weight": 0.043478
+        },
+        {
+          "kpiCode": "KPI_2026_02_GOLIVE",
+          "weight": 0.055556
+        }
+      ]
+    },
+    {
+      "taskCode": "FIN2026PIV-85",
+      "taskName": "[C.1.2][VNPTLoyalty] Yêu cầu kết nối urbox của Vinaphone",
+      "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: PM.Confirm | KPI Labels: 2026.03.Trienkhai | Reporter: Nguyễn Thế Mạnh | Created: 1/27/2026 14:59 | TTU: Tổng, Đang thực hiện",
+      "estimatedHours": 16,
+      "deadline": "2026-04-15T23:59:59Z",
+      "priority": "HIGH",
+      "dependencies": [],
+      "requiredSkills": [
+        "SOFTWARE_DEVELOPMENT",
+        "PROGRAMMING",
+        "PTSP_DOMAIN",
+        "ADMIN_MODULE"
+      ],
+      "kpiImpacts": [
+        {
+          "kpiCode": "KPI_2026_03_TRIENKHAI",
+          "weight": 0.142857
+        }
+      ]
+    },
+    {
+      "taskCode": "FIN2026PIV-86",
+      "taskName": "[C.1.2][VNPTLoyalty] SMS cú pháp đăng ký nhận mã miễn phí chỉ áp dụng GOLF/PC/ CHECKIN gửi 9898 - bổ sung Logic",
+      "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.02.Golive | Reporter: Nguyễn Thế Mạnh | Created: 1/27/2026 15:21 | TTU: Tổng, Hoàn thành",
+      "estimatedHours": 16,
+      "deadline": "2026-02-05T23:59:59Z",
+      "priority": "HIGH",
+      "dependencies": [],
+      "requiredSkills": [
+        "SOFTWARE_DEVELOPMENT",
+        "PROGRAMMING",
+        "PTSP_DOMAIN",
+        "FEATURE_ENHANCEMENT",
+        "ADMIN_MODULE"
+      ],
+      "kpiImpacts": [
+        {
+          "kpiCode": "KPI_2026_02_GOLIVE",
+          "weight": 0.055556
+        }
+      ]
+    },
+    {
+      "taskCode": "FIN2026PIV-87",
+      "taskName": "[C.1.2][VNPTLoyalty] Map lại quà theo tài khoản phân quyền",
+      "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Pending | KPI Labels: 2026.02.Trienkhai, 2026.03.Golive | Reporter: Nguyễn Thế Mạnh | Created: 1/27/2026 15:23 | TTU: Tổng, Tạm dừng",
+      "estimatedHours": 16,
+      "deadline": "2026-03-05T23:59:59Z",
+      "priority": "HIGH",
+      "dependencies": [],
+      "requiredSkills": [
+        "SOFTWARE_DEVELOPMENT",
+        "PROGRAMMING",
+        "PTSP_DOMAIN",
+        "ADMIN_MODULE"
+      ],
+      "kpiImpacts": [
+        {
+          "kpiCode": "KPI_2026_02_TRIENKHAI",
+          "weight": 0.25
+        },
+        {
+          "kpiCode": "KPI_2026_03_GOLIVE",
+          "weight": 0.111111
+        }
+      ]
+    },
+    {
+      "taskCode": "FIN2026PIV-88",
+      "taskName": "[C.1.2][VNPTLoyalty] Tối ưu trải nghiệm đặc quyền của KH",
+      "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.02.Trienkhai, 2026.03.Golive | Reporter: Nguyễn Thế Mạnh | Created: 1/27/2026 15:29 | TTU: Tổng, Hoàn thành",
+      "estimatedHours": 16,
+      "deadline": "2026-03-19T23:59:59Z",
+      "priority": "HIGH",
+      "dependencies": [],
+      "requiredSkills": [
+        "SOFTWARE_DEVELOPMENT",
+        "PROGRAMMING",
+        "PTSP_DOMAIN"
+      ],
+      "kpiImpacts": [
+        {
+          "kpiCode": "KPI_2026_02_TRIENKHAI",
+          "weight": 0.25
+        },
+        {
+          "kpiCode": "KPI_2026_03_GOLIVE",
+          "weight": 0.111111
+        }
+      ]
+    },
+    {
+      "taskCode": "FIN2026PIV-89",
+      "taskName": "[C.1.2] Trên giao diện của MyVNPT khi ưu đãi đã cấp phát hết => Disable nút nhận ưu đãi",
+      "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.03.Trienkhai | Reporter: Nguyễn Thế Mạnh | Created: 1/27/2026 15:53 | TTU: Tổng, Hoàn thành",
+      "estimatedHours": 16,
+      "deadline": null,
+      "priority": "HIGH",
+      "dependencies": [],
+      "requiredSkills": [
+        "SOFTWARE_DEVELOPMENT",
+        "PROGRAMMING",
+        "PTSP_DOMAIN",
+        "MYVNPT",
+        "UI_UX_DESIGN"
+      ],
+      "kpiImpacts": [
+        {
+          "kpiCode": "KPI_2026_03_TRIENKHAI",
+          "weight": 0.142857
+        }
+      ]
+    },
+    {
+      "taskCode": "FIN2026PIV-90",
+      "taskName": "[C.1.2] Điều chỉnh thông tin \"bạn còn xxx lượt sử dụng\"",
+      "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: In Progress | KPI Labels: 2026.03.Golive, 2026.03.Trienkhai | Reporter: Nguyễn Thế Mạnh | Created: 1/27/2026 15:53 | TTU: Tổng, Đang thực hiện",
+      "estimatedHours": 16,
+      "deadline": "2026-03-31T23:59:59Z",
+      "priority": "HIGH",
+      "dependencies": [],
+      "requiredSkills": [
+        "SOFTWARE_DEVELOPMENT",
+        "PROGRAMMING",
+        "PTSP_DOMAIN"
+      ],
+      "kpiImpacts": [
+        {
+          "kpiCode": "KPI_2026_03_GOLIVE",
+          "weight": 0.111111
+        },
+        {
+          "kpiCode": "KPI_2026_03_TRIENKHAI",
+          "weight": 0.142857
+        }
+      ]
+    },
+    {
+      "taskCode": "FIN2026PIV-91",
+      "taskName": "[C.1.2] Hỗ trợ callbot tích hợp APIs đổi điểm gói cước",
+      "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.02.Golive | Reporter: Nguyễn Thế Mạnh | Created: 1/28/2026 9:57 | TTU: Tổng, Hoàn thành",
+      "estimatedHours": 16,
+      "deadline": "2026-02-05T23:59:59Z",
+      "priority": "HIGH",
+      "dependencies": [],
+      "requiredSkills": [
+        "SOFTWARE_DEVELOPMENT",
+        "PROGRAMMING",
+        "PTSP_DOMAIN",
+        "API_INTEGRATION"
+      ],
+      "kpiImpacts": [
+        {
+          "kpiCode": "KPI_2026_02_GOLIVE",
+          "weight": 0.055556
+        }
+      ]
+    },
+    {
+      "taskCode": "FIN2026PIV-109",
+      "taskName": "[C.1] Công cụ quản lý lịch sử tin nhắn MO",
+      "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.02.Golive | Reporter: Nguyễn Thế Mạnh | Created: 12/29/2025 15:00 | TTU: Tổng, Hoàn thành",
+      "estimatedHours": 32,
+      "deadline": "2026-02-10T23:59:59Z",
+      "priority": "HIGH",
+      "dependencies": [],
+      "requiredSkills": [
+        "SOFTWARE_DEVELOPMENT",
+        "PROGRAMMING",
+        "PTSP_DOMAIN"
+      ],
+      "kpiImpacts": [
+        {
+          "kpiCode": "KPI_2026_02_GOLIVE",
+          "weight": 0.055556
+        }
+      ]
+    },
+    {
+      "taskCode": "FIN2026PIV-111",
+      "taskName": "[C.1] Hỗ trợ đẩy dữ liệu từ hệ thống Vinaphone Plus sang Datalake",
+      "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | Sprint: Sprint 1 (05/01 - 09/01) | KPI Labels: 2026.01.Trienkhai, 2026.02.Golive | Reporter: Nguyễn Thế Mạnh | Created: 12/31/2025 16:13 | TTU: Tổng, Hoàn thành",
+      "estimatedHours": 16,
+      "deadline": "2026-02-10T23:59:59Z",
+      "priority": "HIGH",
+      "dependencies": [],
+      "requiredSkills": [
+        "SOFTWARE_DEVELOPMENT",
+        "PROGRAMMING",
+        "PTSP_DOMAIN"
+      ],
+      "kpiImpacts": [
+        {
+          "kpiCode": "KPI_2026_01_TRIENKHAI",
+          "weight": 0.2
+        },
+        {
+          "kpiCode": "KPI_2026_02_GOLIVE",
+          "weight": 0.055556
+        }
+      ]
+    },
+    {
+      "taskCode": "FIN2026PIV-112",
+      "taskName": "[C.1] Công cụ báo cáo đổi điểm VETC",
+      "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.01.Golive, 2026.01.Phatsinh | Reporter: Nguyễn Thế Mạnh | Created: 1/8/2026 11:50 | TTU: Tổng, Hoàn thành",
+      "estimatedHours": 8,
+      "deadline": "2026-01-31T23:59:59Z",
+      "priority": "MEDIUM",
+      "dependencies": [],
+      "requiredSkills": [
+        "SOFTWARE_DEVELOPMENT",
+        "PROGRAMMING",
+        "PTSP_DOMAIN"
+      ],
+      "kpiImpacts": [
+        {
+          "kpiCode": "KPI_2026_01_GOLIVE",
+          "weight": 0.05
+        },
+        {
+          "kpiCode": "KPI_2026_01_PHATSINH",
+          "weight": 0.043478
+        }
+      ]
+    },
+    {
+      "taskCode": "FIN2026PIV-113",
+      "taskName": "[C.1] Nâng cấp báo cáo BC02, BC10",
+      "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.01.Golive, 2026.01.Phatsinh, 2026.01.Trienkhai | Reporter: Nguyễn Thế Mạnh | Created: 1/8/2026 11:34 | TTU: Tổng, Hoàn thành",
+      "estimatedHours": 16,
+      "deadline": "2026-01-31T23:59:59Z",
+      "priority": "HIGH",
+      "dependencies": [],
+      "requiredSkills": [
+        "SOFTWARE_DEVELOPMENT",
+        "PROGRAMMING",
+        "PTSP_DOMAIN",
+        "FEATURE_ENHANCEMENT"
+      ],
+      "kpiImpacts": [
+        {
+          "kpiCode": "KPI_2026_01_GOLIVE",
+          "weight": 0.05
+        },
+        {
+          "kpiCode": "KPI_2026_01_PHATSINH",
+          "weight": 0.043478
+        },
+        {
+          "kpiCode": "KPI_2026_01_TRIENKHAI",
+          "weight": 0.2
+        }
+      ]
+    },
+    {
+      "taskCode": "FIN2026PIV-114",
+      "taskName": "[C.1] Nâng cấp công cụ Cấp phát quà theo chiến dịch",
+      "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.01.Phatsinh, 2026.02.Golive | Reporter: Nguyễn Thế Mạnh | Created: 1/6/2026 16:06 | TTU: Tổng, Hoàn thành",
+      "estimatedHours": 32,
+      "deadline": "2026-02-10T23:59:59Z",
+      "priority": "HIGH",
+      "dependencies": [],
+      "requiredSkills": [
+        "SOFTWARE_DEVELOPMENT",
+        "PROGRAMMING",
+        "PTSP_DOMAIN",
+        "FEATURE_ENHANCEMENT"
+      ],
+      "kpiImpacts": [
+        {
+          "kpiCode": "KPI_2026_01_PHATSINH",
+          "weight": 0.043478
+        },
+        {
+          "kpiCode": "KPI_2026_02_GOLIVE",
+          "weight": 0.055556
+        }
+      ]
+    },
+    {
+      "taskCode": "FIN2026PIV-117",
+      "taskName": "[C.1] Bổ sung kịch bản đổi ưu đãi, kích hoạt mã ưu đãi bằng số thẻ",
+      "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.01.Phatsinh, 2026.02.Golive | Reporter: Nguyễn Thế Mạnh | Created: 12/24/2025 10:29 | TTU: Tổng, Hoàn thành",
+      "estimatedHours": 32,
+      "deadline": "2026-02-16T23:59:59Z",
+      "priority": "HIGH",
+      "dependencies": [],
+      "requiredSkills": [
+        "SOFTWARE_DEVELOPMENT",
+        "PROGRAMMING",
+        "PTSP_DOMAIN",
+        "FEATURE_ENHANCEMENT"
+      ],
+      "kpiImpacts": [
+        {
+          "kpiCode": "KPI_2026_01_PHATSINH",
+          "weight": 0.043478
+        },
+        {
+          "kpiCode": "KPI_2026_02_GOLIVE",
+          "weight": 0.055556
+        }
+      ]
+    },
+    {
+      "taskCode": "FIN2026PIV-150",
+      "taskName": "[C.1.2] Nâng cấp logic đổi gói cước timeout",
+      "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.02.Golive, 2026.02.PhatSinh | Reporter: Nguyễn Thế Mạnh | Created: 2/3/2026 9:56 | TTU: Tổng, Hoàn thành",
+      "estimatedHours": 16,
+      "deadline": "2026-02-10T23:59:59Z",
+      "priority": "HIGH",
+      "dependencies": [],
+      "requiredSkills": [
+        "SOFTWARE_DEVELOPMENT",
+        "PROGRAMMING",
+        "PTSP_DOMAIN",
+        "FEATURE_ENHANCEMENT"
+      ],
+      "kpiImpacts": [
+        {
+          "kpiCode": "KPI_2026_02_GOLIVE",
+          "weight": 0.055556
+        },
+        {
+          "kpiCode": "KPI_2026_02_PHATSINH",
+          "weight": 0.5
+        }
+      ]
+    },
+    {
+      "taskCode": "FIN2026PIV-153",
+      "taskName": "[C.1.1] Nâng cấp CMS",
+      "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.02.Golive, 2026.02.PhatSinh | Reporter: Nguyễn Thế Mạnh | Created: 2/3/2026 13:55 | TTU: Tổng, Hoàn thành",
+      "estimatedHours": 16,
+      "deadline": "2026-02-10T23:59:59Z",
+      "priority": "HIGH",
+      "dependencies": [],
+      "requiredSkills": [
+        "SOFTWARE_DEVELOPMENT",
+        "PROGRAMMING",
+        "PTSP_DOMAIN",
+        "CMS",
+        "FEATURE_ENHANCEMENT"
+      ],
+      "kpiImpacts": [
+        {
+          "kpiCode": "KPI_2026_02_GOLIVE",
+          "weight": 0.055556
+        },
+        {
+          "kpiCode": "KPI_2026_02_PHATSINH",
+          "weight": 0.5
+        }
+      ]
+    },
+    {
+      "taskCode": "FIN2026PIV-154",
+      "taskName": "[C.1] Hỗ trợ đẩy dữ liệu từ hệ thống Vinaphone Plus sang Datalake Phase 2",
+      "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.03.Golive | Reporter: Nguyễn Thế Mạnh | Created: 2/3/2026 14:33 | TTU: Tổng, Hoàn thành",
+      "estimatedHours": 16,
+      "deadline": "2026-03-19T23:59:59Z",
+      "priority": "HIGH",
+      "dependencies": [],
+      "requiredSkills": [
+        "SOFTWARE_DEVELOPMENT",
+        "PROGRAMMING",
+        "PTSP_DOMAIN"
+      ],
+      "kpiImpacts": [
+        {
+          "kpiCode": "KPI_2026_03_GOLIVE",
+          "weight": 0.111111
+        }
+      ]
+    },
+    {
+      "taskCode": "FIN2026PIV-179",
+      "taskName": "[C.1] Chuyển trạng thái của mã ưu đãi - Bổ sung thông tin người đổi hộ",
+      "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.03.Golive | Reporter: Nguyễn Thế Mạnh | Created: 2/25/2026 10:09 | TTU: Tổng, Hoàn thành",
+      "estimatedHours": 32,
+      "deadline": "2026-03-19T23:59:59Z",
+      "priority": "HIGH",
+      "dependencies": [],
+      "requiredSkills": [
+        "SOFTWARE_DEVELOPMENT",
+        "PROGRAMMING",
+        "PTSP_DOMAIN",
+        "FEATURE_ENHANCEMENT"
+      ],
+      "kpiImpacts": [
+        {
+          "kpiCode": "KPI_2026_03_GOLIVE",
+          "weight": 0.111111
+        }
+      ]
+    },
+    {
+      "taskCode": "FIN2026PIV-180",
+      "taskName": "[C.1] Chương trình khuyến mại VNP Plus trên MyVNPT",
+      "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: In Progress | KPI Labels: 2026.02.Trienkhai, 2026.03.Golive | Reporter: Nguyễn Thế Mạnh | Created: 2/25/2026 10:12 | TTU: Tổng, Đang thực hiện",
+      "estimatedHours": 16,
+      "deadline": "2026-03-31T23:59:59Z",
+      "priority": "HIGH",
+      "dependencies": [],
+      "requiredSkills": [
+        "SOFTWARE_DEVELOPMENT",
+        "PROGRAMMING",
+        "PTSP_DOMAIN",
+        "MYVNPT",
+        "ADMIN_MODULE"
+      ],
+      "kpiImpacts": [
+        {
+          "kpiCode": "KPI_2026_02_TRIENKHAI",
+          "weight": 0.25
+        },
+        {
+          "kpiCode": "KPI_2026_03_GOLIVE",
+          "weight": 0.111111
+        }
+      ]
+    },
+    {
+      "taskCode": "FIN2026PIV-181",
+      "taskName": "[C.1] Tối ưu trải nghiệm đặc quyền của KH",
+      "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: In Progress | KPI Labels: 2026.03.Trienkhai | Reporter: Nguyễn Thế Mạnh | Created: 2/25/2026 10:20 | TTU: Tổng, Đang thực hiện",
+      "estimatedHours": 32,
+      "deadline": "2026-04-16T23:59:59Z",
+      "priority": "HIGH",
+      "dependencies": [],
+      "requiredSkills": [
+        "SOFTWARE_DEVELOPMENT",
+        "PROGRAMMING",
+        "PTSP_DOMAIN"
+      ],
+      "kpiImpacts": [
+        {
+          "kpiCode": "KPI_2026_03_TRIENKHAI",
+          "weight": 0.142857
+        }
+      ]
+    },
+    {
+      "taskCode": "FIN2026PIV-182",
+      "taskName": "[C.1] Bổ sung tổng số lượt sử dụng của ưu đãi đặc quyền",
+      "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: In Progress | KPI Labels: 2026.03.Trienkhai | Reporter: Nguyễn Thế Mạnh | Created: 2/25/2026 10:25 | TTU: Tổng, Đang thực hiện",
+      "estimatedHours": 32,
+      "deadline": "2026-04-16T23:59:59Z",
+      "priority": "HIGH",
+      "dependencies": [],
+      "requiredSkills": [
+        "SOFTWARE_DEVELOPMENT",
+        "PROGRAMMING",
+        "PTSP_DOMAIN",
+        "FEATURE_ENHANCEMENT"
+      ],
+      "kpiImpacts": [
+        {
+          "kpiCode": "KPI_2026_03_TRIENKHAI",
+          "weight": 0.142857
+        }
+      ]
+    },
+    {
+      "taskCode": "FIN2026PIV-222",
+      "taskName": "[C.1] Nâng cấp công cụ Hủy ưu đãi",
+      "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.03.Phatsinh, 2026.03.Trienkhai | Reporter: Hoàng Thanh Thủy | Created: 3/11/2026 16:32 | TTU: Tổng, Hoàn thành",
+      "estimatedHours": 16,
+      "deadline": "2026-03-19T23:59:59Z",
+      "priority": "HIGH",
+      "dependencies": [],
+      "requiredSkills": [
+        "SOFTWARE_DEVELOPMENT",
+        "PROGRAMMING",
+        "PTSP_DOMAIN",
+        "FEATURE_ENHANCEMENT"
+      ],
+      "kpiImpacts": [
+        {
+          "kpiCode": "KPI_2026_03_PHATSINH",
+          "weight": 1.0
+        },
+        {
+          "kpiCode": "KPI_2026_03_TRIENKHAI",
+          "weight": 0.142857
+        }
+      ]
+    },
+    {
+      "taskCode": "FIN2026VM-129",
+      "taskName": "[BSS_LOYALTY] Công cụ hỗ trợ hủy ưu đãi",
+      "description": "Project: [Fin2026] VNPT Money | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | Sprint: Sprint 1 (05/01 - 09/01) | KPI Labels: 2026.01.Golive, 2026.01.Trienkhai | Reporter: Hoàng Thanh Thủy | Created: 12/26/2025 8:43 | TTU: Tổng, Hoàn thành",
+      "estimatedHours": 32,
+      "deadline": null,
+      "priority": "HIGH",
+      "dependencies": [],
+      "requiredSkills": [
+        "SOFTWARE_DEVELOPMENT",
+        "PROGRAMMING",
+        "PTSP_DOMAIN"
+      ],
+      "kpiImpacts": [
+        {
+          "kpiCode": "KPI_2026_01_GOLIVE",
+          "weight": 0.05
+        },
+        {
+          "kpiCode": "KPI_2026_01_TRIENKHAI",
+          "weight": 0.2
+        }
+      ]
+    },
+    {
+      "taskCode": "FIN2026VM-131",
+      "taskName": "[C.1] Nâng cấp công cụ Thông tin ưu đãi hội viên",
+      "description": "Project: [Fin2026] VNPT Money | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | Sprint: Sprint 1 (05/01 - 09/01) | KPI Labels: 2026.01.Golive | Reporter: Trần Thị Hương Giang | Created: 12/29/2025 15:09 | TTU: Tổng, Hoàn thành",
+      "estimatedHours": 32,
+      "deadline": null,
+      "priority": "HIGH",
+      "dependencies": [],
+      "requiredSkills": [
+        "SOFTWARE_DEVELOPMENT",
+        "PROGRAMMING",
+        "PTSP_DOMAIN",
+        "FEATURE_ENHANCEMENT"
+      ],
+      "kpiImpacts": [
+        {
+          "kpiCode": "KPI_2026_01_GOLIVE",
+          "weight": 0.05
+        }
+      ]
+    },
+    {
+      "taskCode": "FIN2026VM-150",
+      "taskName": "[C.1] Nâng cấp API cấp cho đối tác CCBS: bổ sung logic tạo user tự động",
+      "description": "Project: [Fin2026] VNPT Money | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | Sprint: Sprint 1 (05/01 - 09/01) | KPI Labels: 2026.01.Golive | Reporter: Trần Thị Hương Giang | Created: 12/30/2025 16:16 | TTU: Tổng, Hoàn thành",
+      "estimatedHours": 32,
+      "deadline": "2026-01-06T23:59:59Z",
+      "priority": "HIGH",
+      "dependencies": [],
+      "requiredSkills": [
+        "SOFTWARE_DEVELOPMENT",
+        "PROGRAMMING",
+        "PTSP_DOMAIN",
+        "API_INTEGRATION",
+        "FEATURE_ENHANCEMENT"
+      ],
+      "kpiImpacts": [
+        {
+          "kpiCode": "KPI_2026_01_GOLIVE",
+          "weight": 0.05
+        }
+      ]
+    },
+    {
+      "taskCode": "FIN2026VM-172",
+      "taskName": "[C.1] Dựng mới công cụ quản lý danh mục đồng bộ, hệ thống đồng bộ, bảng in_dongbo_hethongtichhop",
+      "description": "Project: [Fin2026] VNPT Money | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.01.Golive, 2026.01.Phatsinh | Reporter: Nguyễn Thế Mạnh | Created: 12/31/2025 17:03 | TTU: Tổng, Hoàn thành",
+      "estimatedHours": 32,
+      "deadline": "2026-01-30T23:59:59Z",
+      "priority": "HIGH",
+      "dependencies": [],
+      "requiredSkills": [
+        "SOFTWARE_DEVELOPMENT",
+        "PROGRAMMING",
+        "PTSP_DOMAIN"
+      ],
+      "kpiImpacts": [
+        {
+          "kpiCode": "KPI_2026_01_GOLIVE",
+          "weight": 0.05
+        },
+        {
+          "kpiCode": "KPI_2026_01_PHATSINH",
+          "weight": 0.043478
+        }
+      ]
+    },
+    {
+      "taskCode": "FIN2026VM-189",
+      "taskName": "[C.1.2]Nâng cấp công cụ luồng giao vận EMS",
+      "description": "Project: [Fin2026] VNPT Money | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.01.Golive, 2026.01.Phatsinh | Reporter: Trần Ngọc Anh | Created: 1/5/2026 18:32 | TTU: Tổng, Hoàn thành",
+      "estimatedHours": 32,
+      "deadline": "2026-01-15T23:59:59Z",
+      "priority": "HIGH",
+      "dependencies": [],
+      "requiredSkills": [
+        "SOFTWARE_DEVELOPMENT",
+        "PROGRAMMING",
+        "PTSP_DOMAIN",
+        "FEATURE_ENHANCEMENT"
+      ],
+      "kpiImpacts": [
+        {
+          "kpiCode": "KPI_2026_01_GOLIVE",
+          "weight": 0.05
+        },
+        {
+          "kpiCode": "KPI_2026_01_PHATSINH",
+          "weight": 0.043478
+        }
+      ]
+    },
+    {
+      "taskCode": "FIN2026VM-206",
+      "taskName": "[C.1] Nâng cấp logic xác thực OTP cho luồng: đăng ký, tặng điểm, hủy hội viên",
+      "description": "Project: [Fin2026] VNPT Money | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.01.Golive, 2026.01.Phatsinh | Reporter: Trần Thị Hương Giang | Created: 1/8/2026 14:59 | TTU: Tổng, Hoàn thành",
+      "estimatedHours": 32,
+      "deadline": null,
+      "priority": "HIGH",
+      "dependencies": [],
+      "requiredSkills": [
+        "SOFTWARE_DEVELOPMENT",
+        "PROGRAMMING",
+        "PTSP_DOMAIN",
+        "FEATURE_ENHANCEMENT"
+      ],
+      "kpiImpacts": [
+        {
+          "kpiCode": "KPI_2026_01_GOLIVE",
+          "weight": 0.05
+        },
+        {
+          "kpiCode": "KPI_2026_01_PHATSINH",
+          "weight": 0.043478
+        }
+      ]
+    },
+    {
+      "taskCode": "FIN2026VM-208",
+      "taskName": "[C.1] Xử lý lưu trữ thông tin sau khi kích hoạt mã ưu đãi: cửa hàng áp dụng",
+      "description": "Project: [Fin2026] VNPT Money | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.01.Golive, 2026.01.Phatsinh | Reporter: Trần Thị Hương Giang | Created: 1/8/2026 15:56 | TTU: Tổng, Hoàn thành",
+      "estimatedHours": 32,
+      "deadline": "2026-01-30T23:59:59Z",
+      "priority": "HIGH",
+      "dependencies": [],
+      "requiredSkills": [
+        "SOFTWARE_DEVELOPMENT",
+        "PROGRAMMING",
+        "PTSP_DOMAIN"
+      ],
+      "kpiImpacts": [
+        {
+          "kpiCode": "KPI_2026_01_GOLIVE",
+          "weight": 0.05
+        },
+        {
+          "kpiCode": "KPI_2026_01_PHATSINH",
+          "weight": 0.043478
+        }
+      ]
+    },
+    {
+      "taskCode": "FIN2026VM-211",
+      "taskName": "[C.1] Nâng cấp DESCRIPTION_FIELD_RULE_Quy tắc cấu hình trường Description UAH",
+      "description": "Project: [Fin2026] VNPT Money | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.01.Golive, 2026.01.Phatsinh | Reporter: Nguyễn Thế Mạnh | Created: 1/9/2026 14:10 | TTU: Tổng, Hoàn thành",
+      "estimatedHours": 32,
+      "deadline": "2026-01-30T23:59:59Z",
+      "priority": "HIGH",
+      "dependencies": [],
+      "requiredSkills": [
+        "SOFTWARE_DEVELOPMENT",
+        "PROGRAMMING",
+        "PTSP_DOMAIN",
+        "FEATURE_ENHANCEMENT"
+      ],
+      "kpiImpacts": [
+        {
+          "kpiCode": "KPI_2026_01_GOLIVE",
+          "weight": 0.05
+        },
+        {
+          "kpiCode": "KPI_2026_01_PHATSINH",
+          "weight": 0.043478
+        }
+      ]
+    },
+    {
+      "taskCode": "FIN2026VM-218",
+      "taskName": "[C.1.] [Core + CMS] Nâng cấp công cụ hoàn điểm trên hệ thống Loyalty V+",
+      "description": "Project: [Fin2026] VNPT Money | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.01.Golive, 2026.01.Phatsinh | Reporter: Đinh Thị Mai Chi | Created: 1/10/2026 14:58 | TTU: Tổng, Hoàn thành",
+      "estimatedHours": 16,
+      "deadline": "2026-01-23T23:59:59Z",
+      "priority": "HIGH",
+      "dependencies": [],
+      "requiredSkills": [
+        "SOFTWARE_DEVELOPMENT",
+        "PROGRAMMING",
+        "PTSP_DOMAIN",
+        "CMS",
+        "FEATURE_ENHANCEMENT"
+      ],
+      "kpiImpacts": [
+        {
+          "kpiCode": "KPI_2026_01_GOLIVE",
+          "weight": 0.05
+        },
+        {
+          "kpiCode": "KPI_2026_01_PHATSINH",
+          "weight": 0.043478
+        }
+      ]
+    },
+    {
+      "taskCode": "FIN2026VM-221",
+      "taskName": "[C.1] Nâng cấp báo cáo 06, 11, 24 trên CMS",
+      "description": "Project: [Fin2026] VNPT Money | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.01.Phatsinh, 2026.02.Golive | Reporter: Nguyễn Thế Mạnh | Created: 1/12/2026 10:05 | TTU: Tổng, Hoàn thành",
+      "estimatedHours": 32,
+      "deadline": "2026-02-26T23:59:59Z",
+      "priority": "HIGH",
+      "dependencies": [],
+      "requiredSkills": [
+        "SOFTWARE_DEVELOPMENT",
+        "PROGRAMMING",
+        "PTSP_DOMAIN",
+        "CMS",
+        "FEATURE_ENHANCEMENT"
+      ],
+      "kpiImpacts": [
+        {
+          "kpiCode": "KPI_2026_01_PHATSINH",
+          "weight": 0.043478
+        },
+        {
+          "kpiCode": "KPI_2026_02_GOLIVE",
+          "weight": 0.055556
+        }
+      ]
+    },
+    {
+      "taskCode": "FIN2026VM-225",
+      "taskName": "[C.1] Nâng cấp công cụ Quản lý User",
+      "description": "Project: [Fin2026] VNPT Money | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.01.Golive, 2026.01.Phatsinh | Reporter: Trần Thị Hương Giang | Created: 1/12/2026 16:06 | TTU: Tổng, Hoàn thành",
+      "estimatedHours": 32,
+      "deadline": "2026-01-30T23:59:59Z",
+      "priority": "HIGH",
+      "dependencies": [],
+      "requiredSkills": [
+        "SOFTWARE_DEVELOPMENT",
+        "PROGRAMMING",
+        "PTSP_DOMAIN",
+        "FEATURE_ENHANCEMENT"
+      ],
+      "kpiImpacts": [
+        {
+          "kpiCode": "KPI_2026_01_GOLIVE",
+          "weight": 0.05
+        },
+        {
+          "kpiCode": "KPI_2026_01_PHATSINH",
+          "weight": 0.043478
+        }
+      ]
+    },
+    {
+      "taskCode": "FIN2026VM-262",
+      "taskName": "[C.1] Nâng cấp API thông tin mã ưu đãi - API loyaltyManagement/action/getDetailRewardsByCode: productNumber = refCode",
+      "description": "Project: [Fin2026] VNPT Money | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.01.Phatsinh, 2026.02.Golive | Reporter: Nguyễn Thế Mạnh | Created: 1/20/2026 10:48 | TTU: Tổng, Hoàn thành",
+      "estimatedHours": 32,
+      "deadline": "2026-02-10T23:59:59Z",
+      "priority": "HIGH",
+      "dependencies": [],
+      "requiredSkills": [
+        "SOFTWARE_DEVELOPMENT",
+        "PROGRAMMING",
+        "PTSP_DOMAIN",
+        "API_INTEGRATION",
+        "FEATURE_ENHANCEMENT"
+      ],
+      "kpiImpacts": [
+        {
+          "kpiCode": "KPI_2026_01_PHATSINH",
+          "weight": 0.043478
+        },
+        {
+          "kpiCode": "KPI_2026_02_GOLIVE",
+          "weight": 0.055556
+        }
+      ]
+    },
+    {
+      "taskCode": "FIN2026VM-279",
+      "taskName": "[C1]- [Loyalty]-Tunning tiến trình thu hồi điểm hết hạn",
+      "description": "Project: [Fin2026] VNPT Money | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.01.Golive, 2026.01.Phatsinh | Reporter: Mai Vân Anh | Created: 1/22/2026 10:55 | TTU: Tổng, Hoàn thành",
+      "estimatedHours": 16,
+      "deadline": "2026-02-10T23:59:59Z",
+      "priority": "HIGH",
+      "dependencies": [],
+      "requiredSkills": [
+        "SOFTWARE_DEVELOPMENT",
+        "PROGRAMMING",
+        "PTSP_DOMAIN"
+      ],
+      "kpiImpacts": [
+        {
+          "kpiCode": "KPI_2026_01_GOLIVE",
+          "weight": 0.05
+        },
+        {
+          "kpiCode": "KPI_2026_01_PHATSINH",
+          "weight": 0.043478
+        }
+      ]
+    }
+  ]
+}

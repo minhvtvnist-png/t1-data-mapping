@@ -1,0 +1,125 @@
+{
+  "cycleId": "CYCLE_FIN2026_PIV",
+  "kpiDefinitions": [
+    {
+      "kpiCode": "KPI_2025_12_TRIENKHAI",
+      "kpiName": "Triển khai tháng 12/2025",
+      "description": "KPI sinh từ trường Labels = \"2025.12.TrienKhai\". Đo tỷ lệ hoàn thành các task đóng góp vào KPI này.",
+      "unit": "PERCENT",
+      "formula": "completed_tasks_with_label(2025.12.TrienKhai) / total_tasks_with_label(2025.12.TrienKhai) * 100",
+      "category": "IMPLEMENTATION",
+      "dataType": "NUMERIC",
+      "minValue": 0,
+      "maxValue": 100,
+      "higherIsBetter": true
+    },
+    {
+      "kpiCode": "KPI_2026_01_GOLIVE",
+      "kpiName": "Golive tháng 01/2026",
+      "description": "KPI sinh từ trường Labels = \"2026.01.Golive\". Đo tỷ lệ hoàn thành các task đóng góp vào KPI này.",
+      "unit": "PERCENT",
+      "formula": "completed_tasks_with_label(2026.01.Golive) / total_tasks_with_label(2026.01.Golive) * 100",
+      "category": "DELIVERY",
+      "dataType": "NUMERIC",
+      "minValue": 0,
+      "maxValue": 100,
+      "higherIsBetter": true
+    },
+    {
+      "kpiCode": "KPI_2026_01_PHATSINH",
+      "kpiName": "Phát sinh tháng 01/2026",
+      "description": "KPI sinh từ trường Labels = \"2026.01.Phatsinh\". Đo tỷ lệ hoàn thành các task đóng góp vào KPI này.",
+      "unit": "PERCENT",
+      "formula": "completed_tasks_with_label(2026.01.Phatsinh) / total_tasks_with_label(2026.01.Phatsinh) * 100",
+      "category": "CHANGE_REQUEST",
+      "dataType": "NUMERIC",
+      "minValue": 0,
+      "maxValue": 100,
+      "higherIsBetter": true
+    },
+    {
+      "kpiCode": "KPI_2026_01_TRIENKHAI",
+      "kpiName": "Triển khai tháng 01/2026",
+      "description": "KPI sinh từ trường Labels = \"2026.01.Trienkhai\". Đo tỷ lệ hoàn thành các task đóng góp vào KPI này.",
+      "unit": "PERCENT",
+      "formula": "completed_tasks_with_label(2026.01.Trienkhai) / total_tasks_with_label(2026.01.Trienkhai) * 100",
+      "category": "IMPLEMENTATION",
+      "dataType": "NUMERIC",
+      "minValue": 0,
+      "maxValue": 100,
+      "higherIsBetter": true
+    },
+    {
+      "kpiCode": "KPI_2026_02_GOLIVE",
+      "kpiName": "Golive tháng 02/2026",
+      "description": "KPI sinh từ trường Labels = \"2026.02.Golive\". Đo tỷ lệ hoàn thành các task đóng góp vào KPI này.",
+      "unit": "PERCENT",
+      "formula": "completed_tasks_with_label(2026.02.Golive) / total_tasks_with_label(2026.02.Golive) * 100",
+      "category": "DELIVERY",
+      "dataType": "NUMERIC",
+      "minValue": 0,
+      "maxValue": 100,
+      "higherIsBetter": true
+    },
+    {
+      "kpiCode": "KPI_2026_02_PHATSINH",
+      "kpiName": "Phát sinh tháng 02/2026",
+      "description": "KPI sinh từ trường Labels = \"2026.02.PhatSinh\". Đo tỷ lệ hoàn thành các task đóng góp vào KPI này.",
+      "unit": "PERCENT",
+      "formula": "completed_tasks_with_label(2026.02.PhatSinh) / total_tasks_with_label(2026.02.PhatSinh) * 100",
+      "category": "CHANGE_REQUEST",
+      "dataType": "NUMERIC",
+      "minValue": 0,
+      "maxValue": 100,
+      "higherIsBetter": true
+    },
+    {
+      "kpiCode": "KPI_2026_02_TRIENKHAI",
+      "kpiName": "Triển khai tháng 02/2026",
+      "description": "KPI sinh từ trường Labels = \"2026.02.Trienkhai\". Đo tỷ lệ hoàn thành các task đóng góp vào KPI này.",
+      "unit": "PERCENT",
+      "formula": "completed_tasks_with_label(2026.02.Trienkhai) / total_tasks_with_label(2026.02.Trienkhai) * 100",
+      "category": "IMPLEMENTATION",
+      "dataType": "NUMERIC",
+      "minValue": 0,
+      "maxValue": 100,
+      "higherIsBetter": true
+    },
+    {
+      "kpiCode": "KPI_2026_03_GOLIVE",
+      "kpiName": "Golive tháng 03/2026",
+      "description": "KPI sinh từ trường Labels = \"2026.03.Golive\". Đo tỷ lệ hoàn thành các task đóng góp vào KPI này.",
+      "unit": "PERCENT",
+      "formula": "completed_tasks_with_label(2026.03.Golive) / total_tasks_with_label(2026.03.Golive) * 100",
+      "category": "DELIVERY",
+      "dataType": "NUMERIC",
+      "minValue": 0,
+      "maxValue": 100,
+      "higherIsBetter": true
+    },
+    {
+      "kpiCode": "KPI_2026_03_PHATSINH",
+      "kpiName": "Phát sinh tháng 03/2026",
+      "description": "KPI sinh từ trường Labels = \"2026.03.Phatsinh\". Đo tỷ lệ hoàn thành các task đóng góp vào KPI này.",
+      "unit": "PERCENT",
+      "formula": "completed_tasks_with_label(2026.03.Phatsinh) / total_tasks_with_label(2026.03.Phatsinh) * 100",
+      "category": "CHANGE_REQUEST",
+      "dataType": "NUMERIC",
+      "minValue": 0,
+      "maxValue": 100,
+      "higherIsBetter": true
+    },
+    {
+      "kpiCode": "KPI_2026_03_TRIENKHAI",
+      "kpiName": "Triển khai tháng 03/2026",
+      "description": "KPI sinh từ trường Labels = \"2026.03.Trienkhai\". Đo tỷ lệ hoàn thành các task đóng góp vào KPI này.",
+      "unit": "PERCENT",
+      "formula": "completed_tasks_with_label(2026.03.Trienkhai) / total_tasks_with_label(2026.03.Trienkhai) * 100",
+      "category": "IMPLEMENTATION",
+      "dataType": "NUMERIC",
+      "minValue": 0,
+      "maxValue": 100,
+      "higherIsBetter": true
+    }
+  ]
+}

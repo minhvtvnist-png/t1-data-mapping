@@ -1,0 +1,145 @@
+{
+  "cycleId": "CYCLE_FIN2026_PIV",
+  "kpiTargets": [
+    {
+      "kpiCode": "KPI_2025_12_TRIENKHAI",
+      "targetValue": 100.0,
+      "priority": "MEDIUM",
+      "weight": 0.011111,
+      "threshold": {
+        "warning": 80.0,
+        "critical": 70.0
+      },
+      "appliesTo": {
+        "type": "TEAM",
+        "teamId": "PTSP_TEAM"
+      }
+    },
+    {
+      "kpiCode": "KPI_2026_01_GOLIVE",
+      "targetValue": 100.0,
+      "priority": "HIGH",
+      "weight": 0.222222,
+      "threshold": {
+        "warning": 80.0,
+        "critical": 70.0
+      },
+      "appliesTo": {
+        "type": "TEAM",
+        "teamId": "PTSP_TEAM"
+      }
+    },
+    {
+      "kpiCode": "KPI_2026_01_PHATSINH",
+      "targetValue": 100.0,
+      "priority": "MEDIUM",
+      "weight": 0.255556,
+      "threshold": {
+        "warning": 80.0,
+        "critical": 70.0
+      },
+      "appliesTo": {
+        "type": "TEAM",
+        "teamId": "PTSP_TEAM"
+      }
+    },
+    {
+      "kpiCode": "KPI_2026_01_TRIENKHAI",
+      "targetValue": 100.0,
+      "priority": "MEDIUM",
+      "weight": 0.055556,
+      "threshold": {
+        "warning": 80.0,
+        "critical": 70.0
+      },
+      "appliesTo": {
+        "type": "TEAM",
+        "teamId": "PTSP_TEAM"
+      }
+    },
+    {
+      "kpiCode": "KPI_2026_02_GOLIVE",
+      "targetValue": 100.0,
+      "priority": "HIGH",
+      "weight": 0.2,
+      "threshold": {
+        "warning": 80.0,
+        "critical": 70.0
+      },
+      "appliesTo": {
+        "type": "TEAM",
+        "teamId": "PTSP_TEAM"
+      }
+    },
+    {
+      "kpiCode": "KPI_2026_02_PHATSINH",
+      "targetValue": 100.0,
+      "priority": "MEDIUM",
+      "weight": 0.022222,
+      "threshold": {
+        "warning": 80.0,
+        "critical": 70.0
+      },
+      "appliesTo": {
+        "type": "TEAM",
+        "teamId": "PTSP_TEAM"
+      }
+    },
+    {
+      "kpiCode": "KPI_2026_02_TRIENKHAI",
+      "targetValue": 100.0,
+      "priority": "MEDIUM",
+      "weight": 0.044444,
+      "threshold": {
+        "warning": 80.0,
+        "critical": 70.0
+      },
+      "appliesTo": {
+        "type": "TEAM",
+        "teamId": "PTSP_TEAM"
+      }
+    },
+    {
+      "kpiCode": "KPI_2026_03_GOLIVE",
+      "targetValue": 100.0,
+      "priority": "HIGH",
+      "weight": 0.1,
+      "threshold": {
+        "warning": 80.0,
+        "critical": 70.0
+      },
+      "appliesTo": {
+        "type": "TEAM",
+        "teamId": "PTSP_TEAM"
+      }
+    },
+    {
+      "kpiCode": "KPI_2026_03_PHATSINH",
+      "targetValue": 100.0,
+      "priority": "MEDIUM",
+      "weight": 0.011111,
+      "threshold": {
+        "warning": 80.0,
+        "critical": 70.0
+      },
+      "appliesTo": {
+        "type": "TEAM",
+        "teamId": "PTSP_TEAM"
+      }
+    },
+    {
+      "kpiCode": "KPI_2026_03_TRIENKHAI",
+      "targetValue": 100.0,
+      "priority": "MEDIUM",
+      "weight": 0.077778,
+      "threshold": {
+        "warning": 80.0,
+        "critical": 70.0
+      },
+      "appliesTo": {
+        "type": "TEAM",
+        "teamId": "PTSP_TEAM"
+      }
+    }
+  ]
+}

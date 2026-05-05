@@ -1,0 +1,3922 @@
+{
+  "cycleIdUsedForPayloads": "CYCLE_FIN2026_PIV",
+  "endpointPayloads": [
+    {
+      "method": "POST",
+      "path": "/api/v1/kpi/cycles",
+      "bodyFile": "t1_cycle_payload.json",
+      "body": {
+        "cycleName": "[Fin2026] Platform In VNPT - [C.1] VNPT Loyalty Platform",
+        "startDate": "2025-08-18T00:00:00Z",
+        "endDate": "2027-04-30T23:59:59Z",
+        "cycleType": "QUARTERLY",
+        "previousCycleId": null
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/kpi/definitions",
+      "bodyFile": "t1_kpi_definitions_payload.json",
+      "body": {
+        "cycleId": "CYCLE_FIN2026_PIV",
+        "kpiDefinitions": [
+          {
+            "kpiCode": "KPI_2025_12_TRIENKHAI",
+            "kpiName": "Triển khai tháng 12/2025",
+            "description": "KPI sinh từ trường Labels = \"2025.12.TrienKhai\". Đo tỷ lệ hoàn thành các task đóng góp vào KPI này.",
+            "unit": "PERCENT",
+            "formula": "completed_tasks_with_label(2025.12.TrienKhai) / total_tasks_with_label(2025.12.TrienKhai) * 100",
+            "category": "IMPLEMENTATION",
+            "dataType": "NUMERIC",
+            "minValue": 0,
+            "maxValue": 100,
+            "higherIsBetter": true
+          },
+          {
+            "kpiCode": "KPI_2026_01_GOLIVE",
+            "kpiName": "Golive tháng 01/2026",
+            "description": "KPI sinh từ trường Labels = \"2026.01.Golive\". Đo tỷ lệ hoàn thành các task đóng góp vào KPI này.",
+            "unit": "PERCENT",
+            "formula": "completed_tasks_with_label(2026.01.Golive) / total_tasks_with_label(2026.01.Golive) * 100",
+            "category": "DELIVERY",
+            "dataType": "NUMERIC",
+            "minValue": 0,
+            "maxValue": 100,
+            "higherIsBetter": true
+          },
+          {
+            "kpiCode": "KPI_2026_01_PHATSINH",
+            "kpiName": "Phát sinh tháng 01/2026",
+            "description": "KPI sinh từ trường Labels = \"2026.01.Phatsinh\". Đo tỷ lệ hoàn thành các task đóng góp vào KPI này.",
+            "unit": "PERCENT",
+            "formula": "completed_tasks_with_label(2026.01.Phatsinh) / total_tasks_with_label(2026.01.Phatsinh) * 100",
+            "category": "CHANGE_REQUEST",
+            "dataType": "NUMERIC",
+            "minValue": 0,
+            "maxValue": 100,
+            "higherIsBetter": true
+          },
+          {
+            "kpiCode": "KPI_2026_01_TRIENKHAI",
+            "kpiName": "Triển khai tháng 01/2026",
+            "description": "KPI sinh từ trường Labels = \"2026.01.Trienkhai\". Đo tỷ lệ hoàn thành các task đóng góp vào KPI này.",
+            "unit": "PERCENT",
+            "formula": "completed_tasks_with_label(2026.01.Trienkhai) / total_tasks_with_label(2026.01.Trienkhai) * 100",
+            "category": "IMPLEMENTATION",
+            "dataType": "NUMERIC",
+            "minValue": 0,
+            "maxValue": 100,
+            "higherIsBetter": true
+          },
+          {
+            "kpiCode": "KPI_2026_02_GOLIVE",
+            "kpiName": "Golive tháng 02/2026",
+            "description": "KPI sinh từ trường Labels = \"2026.02.Golive\". Đo tỷ lệ hoàn thành các task đóng góp vào KPI này.",
+            "unit": "PERCENT",
+            "formula": "completed_tasks_with_label(2026.02.Golive) / total_tasks_with_label(2026.02.Golive) * 100",
+            "category": "DELIVERY",
+            "dataType": "NUMERIC",
+            "minValue": 0,
+            "maxValue": 100,
+            "higherIsBetter": true
+          },
+          {
+            "kpiCode": "KPI_2026_02_PHATSINH",
+            "kpiName": "Phát sinh tháng 02/2026",
+            "description": "KPI sinh từ trường Labels = \"2026.02.PhatSinh\". Đo tỷ lệ hoàn thành các task đóng góp vào KPI này.",
+            "unit": "PERCENT",
+            "formula": "completed_tasks_with_label(2026.02.PhatSinh) / total_tasks_with_label(2026.02.PhatSinh) * 100",
+            "category": "CHANGE_REQUEST",
+            "dataType": "NUMERIC",
+            "minValue": 0,
+            "maxValue": 100,
+            "higherIsBetter": true
+          },
+          {
+            "kpiCode": "KPI_2026_02_TRIENKHAI",
+            "kpiName": "Triển khai tháng 02/2026",
+            "description": "KPI sinh từ trường Labels = \"2026.02.Trienkhai\". Đo tỷ lệ hoàn thành các task đóng góp vào KPI này.",
+            "unit": "PERCENT",
+            "formula": "completed_tasks_with_label(2026.02.Trienkhai) / total_tasks_with_label(2026.02.Trienkhai) * 100",
+            "category": "IMPLEMENTATION",
+            "dataType": "NUMERIC",
+            "minValue": 0,
+            "maxValue": 100,
+            "higherIsBetter": true
+          },
+          {
+            "kpiCode": "KPI_2026_03_GOLIVE",
+            "kpiName": "Golive tháng 03/2026",
+            "description": "KPI sinh từ trường Labels = \"2026.03.Golive\". Đo tỷ lệ hoàn thành các task đóng góp vào KPI này.",
+            "unit": "PERCENT",
+            "formula": "completed_tasks_with_label(2026.03.Golive) / total_tasks_with_label(2026.03.Golive) * 100",
+            "category": "DELIVERY",
+            "dataType": "NUMERIC",
+            "minValue": 0,
+            "maxValue": 100,
+            "higherIsBetter": true
+          },
+          {
+            "kpiCode": "KPI_2026_03_PHATSINH",
+            "kpiName": "Phát sinh tháng 03/2026",
+            "description": "KPI sinh từ trường Labels = \"2026.03.Phatsinh\". Đo tỷ lệ hoàn thành các task đóng góp vào KPI này.",
+            "unit": "PERCENT",
+            "formula": "completed_tasks_with_label(2026.03.Phatsinh) / total_tasks_with_label(2026.03.Phatsinh) * 100",
+            "category": "CHANGE_REQUEST",
+            "dataType": "NUMERIC",
+            "minValue": 0,
+            "maxValue": 100,
+            "higherIsBetter": true
+          },
+          {
+            "kpiCode": "KPI_2026_03_TRIENKHAI",
+            "kpiName": "Triển khai tháng 03/2026",
+            "description": "KPI sinh từ trường Labels = \"2026.03.Trienkhai\". Đo tỷ lệ hoàn thành các task đóng góp vào KPI này.",
+            "unit": "PERCENT",
+            "formula": "completed_tasks_with_label(2026.03.Trienkhai) / total_tasks_with_label(2026.03.Trienkhai) * 100",
+            "category": "IMPLEMENTATION",
+            "dataType": "NUMERIC",
+            "minValue": 0,
+            "maxValue": 100,
+            "higherIsBetter": true
+          }
+        ]
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/kpi/targets",
+      "bodyFile": "t1_kpi_targets_payload.json",
+      "body": {
+        "cycleId": "CYCLE_FIN2026_PIV",
+        "kpiTargets": [
+          {
+            "kpiCode": "KPI_2025_12_TRIENKHAI",
+            "targetValue": 100.0,
+            "priority": "MEDIUM",
+            "weight": 0.011111,
+            "threshold": {
+              "warning": 80.0,
+              "critical": 70.0
+            },
+            "appliesTo": {
+              "type": "TEAM",
+              "teamId": "PTSP_TEAM"
+            }
+          },
+          {
+            "kpiCode": "KPI_2026_01_GOLIVE",
+            "targetValue": 100.0,
+            "priority": "HIGH",
+            "weight": 0.222222,
+            "threshold": {
+              "warning": 80.0,
+              "critical": 70.0
+            },
+            "appliesTo": {
+              "type": "TEAM",
+              "teamId": "PTSP_TEAM"
+            }
+          },
+          {
+            "kpiCode": "KPI_2026_01_PHATSINH",
+            "targetValue": 100.0,
+            "priority": "MEDIUM",
+            "weight": 0.255556,
+            "threshold": {
+              "warning": 80.0,
+              "critical": 70.0
+            },
+            "appliesTo": {
+              "type": "TEAM",
+              "teamId": "PTSP_TEAM"
+            }
+          },
+          {
+            "kpiCode": "KPI_2026_01_TRIENKHAI",
+            "targetValue": 100.0,
+            "priority": "MEDIUM",
+            "weight": 0.055556,
+            "threshold": {
+              "warning": 80.0,
+              "critical": 70.0
+            },
+            "appliesTo": {
+              "type": "TEAM",
+              "teamId": "PTSP_TEAM"
+            }
+          },
+          {
+            "kpiCode": "KPI_2026_02_GOLIVE",
+            "targetValue": 100.0,
+            "priority": "HIGH",
+            "weight": 0.2,
+            "threshold": {
+              "warning": 80.0,
+              "critical": 70.0
+            },
+            "appliesTo": {
+              "type": "TEAM",
+              "teamId": "PTSP_TEAM"
+            }
+          },
+          {
+            "kpiCode": "KPI_2026_02_PHATSINH",
+            "targetValue": 100.0,
+            "priority": "MEDIUM",
+            "weight": 0.022222,
+            "threshold": {
+              "warning": 80.0,
+              "critical": 70.0
+            },
+            "appliesTo": {
+              "type": "TEAM",
+              "teamId": "PTSP_TEAM"
+            }
+          },
+          {
+            "kpiCode": "KPI_2026_02_TRIENKHAI",
+            "targetValue": 100.0,
+            "priority": "MEDIUM",
+            "weight": 0.044444,
+            "threshold": {
+              "warning": 80.0,
+              "critical": 70.0
+            },
+            "appliesTo": {
+              "type": "TEAM",
+              "teamId": "PTSP_TEAM"
+            }
+          },
+          {
+            "kpiCode": "KPI_2026_03_GOLIVE",
+            "targetValue": 100.0,
+            "priority": "HIGH",
+            "weight": 0.1,
+            "threshold": {
+              "warning": 80.0,
+              "critical": 70.0
+            },
+            "appliesTo": {
+              "type": "TEAM",
+              "teamId": "PTSP_TEAM"
+            }
+          },
+          {
+            "kpiCode": "KPI_2026_03_PHATSINH",
+            "targetValue": 100.0,
+            "priority": "MEDIUM",
+            "weight": 0.011111,
+            "threshold": {
+              "warning": 80.0,
+              "critical": 70.0
+            },
+            "appliesTo": {
+              "type": "TEAM",
+              "teamId": "PTSP_TEAM"
+            }
+          },
+          {
+            "kpiCode": "KPI_2026_03_TRIENKHAI",
+            "targetValue": 100.0,
+            "priority": "MEDIUM",
+            "weight": 0.077778,
+            "threshold": {
+              "warning": 80.0,
+              "critical": 70.0
+            },
+            "appliesTo": {
+              "type": "TEAM",
+              "teamId": "PTSP_TEAM"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/tasks/batch",
+      "bodyFile": "t1_tasks_batch_payload.json",
+      "body": {
+        "cycleId": "CYCLE_FIN2026_PIV",
+        "tasks": [
+          {
+            "taskCode": "FIN2026PIV-12",
+            "taskName": "[C.1.2][VNPTLoyalty] Nâng cấp tính năng phục vụ người dùng CMS",
+            "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | Sprint: Sprint 1 (05/01 - 09/01) | KPI Labels: 2026.01.Golive | Reporter: Nguyễn Thế Mạnh | Created: 12/26/2025 9:39 | TTU: Tổng, Hoàn thành",
+            "estimatedHours": 16,
+            "deadline": "2026-01-15T23:59:59Z",
+            "priority": "HIGH",
+            "dependencies": [],
+            "requiredSkills": [
+              "SOFTWARE_DEVELOPMENT",
+              "PROGRAMMING",
+              "PTSP_DOMAIN",
+              "CMS",
+              "FEATURE_ENHANCEMENT",
+              "ADMIN_MODULE"
+            ],
+            "kpiImpacts": [
+              {
+                "kpiCode": "KPI_2026_01_GOLIVE",
+                "weight": 0.05
+              }
+            ]
+          },
+          {
+            "taskCode": "FIN2026PIV-13",
+            "taskName": "[C.1.2] Triển khai các chương trình theo chính sách 2026",
+            "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | Sprint: Sprint 1 (05/01 - 09/01) | KPI Labels: 2026.01.Trienkhai | Reporter: Nguyễn Thế Mạnh | Created: 12/26/2025 9:40 | TTU: Tổng, Hoàn thành",
+            "estimatedHours": 16,
+            "deadline": "2026-01-08T23:59:59Z",
+            "priority": "HIGH",
+            "dependencies": [],
+            "requiredSkills": [
+              "SOFTWARE_DEVELOPMENT",
+              "PROGRAMMING",
+              "PTSP_DOMAIN",
+              "DEPLOYMENT"
+            ],
+            "kpiImpacts": [
+              {
+                "kpiCode": "KPI_2026_01_TRIENKHAI",
+                "weight": 0.2
+              }
+            ]
+          },
+          {
+            "taskCode": "FIN2026PIV-14",
+            "taskName": "[C.1.1] Xây dựng phân hệ hợp nhất điểm Loyalty giữa các điểm chạm",
+            "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: PM.Confirm | KPI Labels: 2026.03.Trienkhai | Reporter: Nguyễn Thế Mạnh | Created: 12/26/2025 9:41 | TTU: Tổng, Đang thực hiện",
+            "estimatedHours": 8,
+            "deadline": "2027-04-30T23:59:59Z",
+            "priority": "MEDIUM",
+            "dependencies": [],
+            "requiredSkills": [
+              "SOFTWARE_DEVELOPMENT",
+              "PROGRAMMING",
+              "PTSP_DOMAIN",
+              "API_INTEGRATION"
+            ],
+            "kpiImpacts": [
+              {
+                "kpiCode": "KPI_2026_03_TRIENKHAI",
+                "weight": 0.142857
+              }
+            ]
+          },
+          {
+            "taskCode": "FIN2026PIV-27",
+            "taskName": "[C.1.2][VNPTLoyalty] Nâng cấp tính năng cập nhật trạng thái ưu đãi - Bổ sung chức năng hủy ưu đãi, hoàn điểm",
+            "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | Sprint: Sprint 1 (05/01 - 09/01) | KPI Labels: 2026.01.Golive | Reporter: Nguyễn Thế Mạnh | Created: 1/6/2026 9:33 | TTU: Tổng, Hoàn thành",
+            "estimatedHours": 16,
+            "deadline": "2026-01-16T23:59:59Z",
+            "priority": "HIGH",
+            "dependencies": [],
+            "requiredSkills": [
+              "SOFTWARE_DEVELOPMENT",
+              "PROGRAMMING",
+              "PTSP_DOMAIN",
+              "FEATURE_ENHANCEMENT",
+              "ADMIN_MODULE"
+            ],
+            "kpiImpacts": [
+              {
+                "kpiCode": "KPI_2026_01_GOLIVE",
+                "weight": 0.05
+              }
+            ]
+          },
+          {
+            "taskCode": "FIN2026PIV-28",
+            "taskName": "[C.1.2][VNPTLoyalty] Xây dựng giao diện pre-login trên MyVNPT",
+            "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: In Progress | KPI Labels: 2026.03.Golive | Reporter: Nguyễn Thế Mạnh | Created: 1/6/2026 9:35 | TTU: Tổng, Đang thực hiện",
+            "estimatedHours": 16,
+            "deadline": "2026-03-31T23:59:59Z",
+            "priority": "HIGH",
+            "dependencies": [],
+            "requiredSkills": [
+              "SOFTWARE_DEVELOPMENT",
+              "PROGRAMMING",
+              "PTSP_DOMAIN",
+              "MYVNPT",
+              "UI_UX_DESIGN",
+              "ADMIN_MODULE"
+            ],
+            "kpiImpacts": [
+              {
+                "kpiCode": "KPI_2026_03_GOLIVE",
+                "weight": 0.111111
+              }
+            ]
+          },
+          {
+            "taskCode": "FIN2026PIV-29",
+            "taskName": "[C.1.2][VNPTLoyalty] Kiểm tra SMS, nhiều KH báo không nhận được SMS khi lấy trên app",
+            "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.01.Golive | Reporter: Nguyễn Thế Mạnh | Created: 1/6/2026 9:41 | TTU: Tổng, Hoàn thành",
+            "estimatedHours": 16,
+            "deadline": "2026-01-15T23:59:59Z",
+            "priority": "HIGH",
+            "dependencies": [],
+            "requiredSkills": [
+              "SOFTWARE_DEVELOPMENT",
+              "PROGRAMMING",
+              "PTSP_DOMAIN",
+              "ADMIN_MODULE"
+            ],
+            "kpiImpacts": [
+              {
+                "kpiCode": "KPI_2026_01_GOLIVE",
+                "weight": 0.05
+              }
+            ]
+          },
+          {
+            "taskCode": "FIN2026PIV-30",
+            "taskName": "[C.1.2][VNPTLoyalty] SMS cú pháp đăng ký nhận mã miễn phí chỉ áp dụng GOLF/PC/ CHECKIN gửi 9898",
+            "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.01.Golive | Reporter: Nguyễn Thế Mạnh | Created: 1/6/2026 9:44 | TTU: Tổng, Hoàn thành",
+            "estimatedHours": 16,
+            "deadline": "2026-01-15T23:59:59Z",
+            "priority": "HIGH",
+            "dependencies": [],
+            "requiredSkills": [
+              "SOFTWARE_DEVELOPMENT",
+              "PROGRAMMING",
+              "PTSP_DOMAIN",
+              "ADMIN_MODULE"
+            ],
+            "kpiImpacts": [
+              {
+                "kpiCode": "KPI_2026_01_GOLIVE",
+                "weight": 0.05
+              }
+            ]
+          },
+          {
+            "taskCode": "FIN2026PIV-31",
+            "taskName": "[C.1.2][VNPTLoyalty] Map lại các chương trình theo tài khoản phân quyền",
+            "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.01.Golive | Reporter: Nguyễn Thế Mạnh | Created: 1/6/2026 9:44 | TTU: Tổng, Hoàn thành",
+            "estimatedHours": 16,
+            "deadline": "2026-01-16T23:59:59Z",
+            "priority": "HIGH",
+            "dependencies": [],
+            "requiredSkills": [
+              "SOFTWARE_DEVELOPMENT",
+              "PROGRAMMING",
+              "PTSP_DOMAIN",
+              "ADMIN_MODULE"
+            ],
+            "kpiImpacts": [
+              {
+                "kpiCode": "KPI_2026_01_GOLIVE",
+                "weight": 0.05
+              }
+            ]
+          },
+          {
+            "taskCode": "FIN2026PIV-33",
+            "taskName": "[C.1.2][VNPTLoyalty] Tối ưu lại các trường thông tin cấu hình trong CMS",
+            "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.03.Golive | Reporter: Nguyễn Thế Mạnh | Created: 1/6/2026 9:49 | TTU: Tổng, Hoàn thành",
+            "estimatedHours": 16,
+            "deadline": "2026-03-31T23:59:59Z",
+            "priority": "HIGH",
+            "dependencies": [],
+            "requiredSkills": [
+              "SOFTWARE_DEVELOPMENT",
+              "PROGRAMMING",
+              "PTSP_DOMAIN",
+              "CMS",
+              "ADMIN_MODULE"
+            ],
+            "kpiImpacts": [
+              {
+                "kpiCode": "KPI_2026_03_GOLIVE",
+                "weight": 0.111111
+              }
+            ]
+          },
+          {
+            "taskCode": "FIN2026PIV-34",
+            "taskName": "[C.1.2][VNPTLoyalty] Lựa chọn cho phép hiển thị \"quà còn trong kho\" theo hướng optional",
+            "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.02.Trienkhai, 2026.03.Golive | Reporter: Nguyễn Thế Mạnh | Created: 1/6/2026 9:51 | TTU: Tổng, Hoàn thành",
+            "estimatedHours": 16,
+            "deadline": "2026-03-10T23:59:59Z",
+            "priority": "HIGH",
+            "dependencies": [],
+            "requiredSkills": [
+              "SOFTWARE_DEVELOPMENT",
+              "PROGRAMMING",
+              "PTSP_DOMAIN",
+              "ADMIN_MODULE"
+            ],
+            "kpiImpacts": [
+              {
+                "kpiCode": "KPI_2026_02_TRIENKHAI",
+                "weight": 0.25
+              },
+              {
+                "kpiCode": "KPI_2026_03_GOLIVE",
+                "weight": 0.111111
+              }
+            ]
+          },
+          {
+            "taskCode": "FIN2026PIV-37",
+            "taskName": "[C.1]  Turnning màn hình thông tin ngày xét hạng kế tiếp trên MyVNPT, thay đổi định dạng ngày tháng",
+            "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.01.Phatsinh | Reporter: Nguyễn Thế Mạnh | Created: 1/7/2026 10:30 | TTU: Tổng, Hoàn thành",
+            "estimatedHours": 8,
+            "deadline": "2026-01-15T23:59:59Z",
+            "priority": "MEDIUM",
+            "dependencies": [],
+            "requiredSkills": [
+              "SOFTWARE_DEVELOPMENT",
+              "PROGRAMMING",
+              "PTSP_DOMAIN",
+              "MYVNPT"
+            ],
+            "kpiImpacts": [
+              {
+                "kpiCode": "KPI_2026_01_PHATSINH",
+                "weight": 0.043478
+              }
+            ]
+          },
+          {
+            "taskCode": "FIN2026PIV-38",
+            "taskName": "[C.1]  Tối ưu logic xử lý Core Loyalty",
+            "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.01.Phatsinh | Reporter: Nguyễn Thế Mạnh | Created: 1/7/2026 11:07 | TTU: Tổng, Hoàn thành",
+            "estimatedHours": 8,
+            "deadline": "2026-01-15T23:59:59Z",
+            "priority": "MEDIUM",
+            "dependencies": [],
+            "requiredSkills": [
+              "SOFTWARE_DEVELOPMENT",
+              "PROGRAMMING",
+              "PTSP_DOMAIN"
+            ],
+            "kpiImpacts": [
+              {
+                "kpiCode": "KPI_2026_01_PHATSINH",
+                "weight": 0.043478
+              }
+            ]
+          },
+          {
+            "taskCode": "FIN2026PIV-46",
+            "taskName": "[BSS_LOYALTY] Dựng mới Công cụ thêm mã dịch vụ, mã thanh toán trên CMS",
+            "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.02.Golive | Reporter: Trần Thị Hương Giang | Created: 8/18/2025 13:53 | TTU: Tổng, Hoàn thành",
+            "estimatedHours": 8,
+            "deadline": "2026-03-03T23:59:59Z",
+            "priority": "MEDIUM",
+            "dependencies": [],
+            "requiredSkills": [
+              "SOFTWARE_DEVELOPMENT",
+              "PROGRAMMING",
+              "PTSP_DOMAIN",
+              "CMS"
+            ],
+            "kpiImpacts": [
+              {
+                "kpiCode": "KPI_2026_02_GOLIVE",
+                "weight": 0.055556
+              }
+            ]
+          },
+          {
+            "taskCode": "FIN2026PIV-47",
+            "taskName": "[BSS_LOYALTY] Nâng cấp tiến trình chạy các báo cáo: BC01, BC02, BC42",
+            "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.01.Trienkhai, 2026.02.Golive | Reporter: Nguyễn Thế Mạnh | Created: 12/25/2025 10:03 | TTU: Tổng, Hoàn thành",
+            "estimatedHours": 32,
+            "deadline": "2026-02-10T23:59:59Z",
+            "priority": "HIGH",
+            "dependencies": [],
+            "requiredSkills": [
+              "SOFTWARE_DEVELOPMENT",
+              "PROGRAMMING",
+              "PTSP_DOMAIN",
+              "FEATURE_ENHANCEMENT"
+            ],
+            "kpiImpacts": [
+              {
+                "kpiCode": "KPI_2026_01_TRIENKHAI",
+                "weight": 0.2
+              },
+              {
+                "kpiCode": "KPI_2026_02_GOLIVE",
+                "weight": 0.055556
+              }
+            ]
+          },
+          {
+            "taskCode": "FIN2026PIV-48",
+            "taskName": "[C.1] BSS_LOYALTY_ Nâng cấp tiến trình chạy các báo cáo BC02, BC01",
+            "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2025.12.TrienKhai, 2026.02.Golive | Reporter: Nguyễn Thế Mạnh | Created: 12/30/2025 16:12 | TTU: Tổng, Hoàn thành",
+            "estimatedHours": 16,
+            "deadline": "2026-02-26T23:59:59Z",
+            "priority": "HIGH",
+            "dependencies": [],
+            "requiredSkills": [
+              "SOFTWARE_DEVELOPMENT",
+              "PROGRAMMING",
+              "PTSP_DOMAIN",
+              "FEATURE_ENHANCEMENT"
+            ],
+            "kpiImpacts": [
+              {
+                "kpiCode": "KPI_2025_12_TRIENKHAI",
+                "weight": 1.0
+              },
+              {
+                "kpiCode": "KPI_2026_02_GOLIVE",
+                "weight": 0.055556
+              }
+            ]
+          },
+          {
+            "taskCode": "FIN2026PIV-55",
+            "taskName": "[C.1] Triển khai chương trình tết 2026 cho Vinaphone Plus trên điểm chạm MyVNPT",
+            "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.01.Phatsinh, 2026.02.Golive | Reporter: Nguyễn Thế Mạnh | Created: 1/12/2026 16:47 | TTU: Tổng, Hoàn thành",
+            "estimatedHours": 32,
+            "deadline": "2026-02-09T23:59:59Z",
+            "priority": "HIGH",
+            "dependencies": [],
+            "requiredSkills": [
+              "SOFTWARE_DEVELOPMENT",
+              "PROGRAMMING",
+              "PTSP_DOMAIN",
+              "MYVNPT",
+              "DEPLOYMENT"
+            ],
+            "kpiImpacts": [
+              {
+                "kpiCode": "KPI_2026_01_PHATSINH",
+                "weight": 0.043478
+              },
+              {
+                "kpiCode": "KPI_2026_02_GOLIVE",
+                "weight": 0.055556
+              }
+            ]
+          },
+          {
+            "taskCode": "FIN2026PIV-56",
+            "taskName": "[C.1] Nâng cấp công cụ quản lý điểm hội viên:",
+            "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.01.Golive, 2026.01.Phatsinh | Reporter: Trần Thị Hương Giang | Created: 1/12/2026 16:51 | TTU: Tổng, Hoàn thành",
+            "estimatedHours": 32,
+            "deadline": "2026-01-29T23:59:59Z",
+            "priority": "HIGH",
+            "dependencies": [],
+            "requiredSkills": [
+              "SOFTWARE_DEVELOPMENT",
+              "PROGRAMMING",
+              "PTSP_DOMAIN",
+              "FEATURE_ENHANCEMENT"
+            ],
+            "kpiImpacts": [
+              {
+                "kpiCode": "KPI_2026_01_GOLIVE",
+                "weight": 0.05
+              },
+              {
+                "kpiCode": "KPI_2026_01_PHATSINH",
+                "weight": 0.043478
+              }
+            ]
+          },
+          {
+            "taskCode": "FIN2026PIV-60",
+            "taskName": "[C.1] Nâng cấp lấy thông tin expireDate từ RewardHub về Loyalty",
+            "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.01.Golive, 2026.01.Phatsinh | Reporter: Trần Thị Hương Giang | Created: 1/14/2026 10:04 | TTU: Tổng, Hoàn thành",
+            "estimatedHours": 32,
+            "deadline": "2026-01-29T23:59:59Z",
+            "priority": "HIGH",
+            "dependencies": [],
+            "requiredSkills": [
+              "SOFTWARE_DEVELOPMENT",
+              "PROGRAMMING",
+              "PTSP_DOMAIN",
+              "FEATURE_ENHANCEMENT"
+            ],
+            "kpiImpacts": [
+              {
+                "kpiCode": "KPI_2026_01_GOLIVE",
+                "weight": 0.05
+              },
+              {
+                "kpiCode": "KPI_2026_01_PHATSINH",
+                "weight": 0.043478
+              }
+            ]
+          },
+          {
+            "taskCode": "FIN2026PIV-64",
+            "taskName": "[C.1] Nâng cấp Logic tổng hợp dữ liệu cước theo tháng của hội viên",
+            "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.01.Phatsinh, 2026.02.Golive | Reporter: Nguyễn Thế Mạnh | Created: 1/15/2026 14:17 | TTU: Tổng, Hoàn thành",
+            "estimatedHours": 32,
+            "deadline": "2026-02-26T23:59:59Z",
+            "priority": "HIGH",
+            "dependencies": [],
+            "requiredSkills": [
+              "SOFTWARE_DEVELOPMENT",
+              "PROGRAMMING",
+              "PTSP_DOMAIN",
+              "FEATURE_ENHANCEMENT"
+            ],
+            "kpiImpacts": [
+              {
+                "kpiCode": "KPI_2026_01_PHATSINH",
+                "weight": 0.043478
+              },
+              {
+                "kpiCode": "KPI_2026_02_GOLIVE",
+                "weight": 0.055556
+              }
+            ]
+          },
+          {
+            "taskCode": "FIN2026PIV-69",
+            "taskName": "[C.1] Nâng cấp báo cáo 27, 43",
+            "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.01.Phatsinh, 2026.02.Golive | Reporter: Nguyễn Thế Mạnh | Created: 1/19/2026 9:16 | TTU: Tổng, Hoàn thành",
+            "estimatedHours": 32,
+            "deadline": "2026-02-26T23:59:59Z",
+            "priority": "HIGH",
+            "dependencies": [],
+            "requiredSkills": [
+              "SOFTWARE_DEVELOPMENT",
+              "PROGRAMMING",
+              "PTSP_DOMAIN",
+              "FEATURE_ENHANCEMENT"
+            ],
+            "kpiImpacts": [
+              {
+                "kpiCode": "KPI_2026_01_PHATSINH",
+                "weight": 0.043478
+              },
+              {
+                "kpiCode": "KPI_2026_02_GOLIVE",
+                "weight": 0.055556
+              }
+            ]
+          },
+          {
+            "taskCode": "FIN2026PIV-73",
+            "taskName": "[C.1] Nâng cấp API lấy danh sách lịch sử tích điểm API loyaltyManagement/programMember/transactionHistory",
+            "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.01.Phatsinh, 2026.02.Golive | Reporter: Nguyễn Thế Mạnh | Created: 1/21/2026 15:49 | TTU: Tổng, Hoàn thành",
+            "estimatedHours": 32,
+            "deadline": "2026-02-10T23:59:59Z",
+            "priority": "HIGH",
+            "dependencies": [],
+            "requiredSkills": [
+              "SOFTWARE_DEVELOPMENT",
+              "PROGRAMMING",
+              "PTSP_DOMAIN",
+              "API_INTEGRATION",
+              "FEATURE_ENHANCEMENT"
+            ],
+            "kpiImpacts": [
+              {
+                "kpiCode": "KPI_2026_01_PHATSINH",
+                "weight": 0.043478
+              },
+              {
+                "kpiCode": "KPI_2026_02_GOLIVE",
+                "weight": 0.055556
+              }
+            ]
+          },
+          {
+            "taskCode": "FIN2026PIV-84",
+            "taskName": "[C.1] Nâng cấp API issueRewardWithDelivery: làm rõ mã lỗi, action sau khi có mã lỗi hết quà. Nâng cấp câu lệnh kiểm tra điều kiện GROUP_CAMPAIGN_DETAIL",
+            "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.01.Phatsinh, 2026.02.Golive | Reporter: Nguyễn Thế Mạnh | Created: 1/27/2026 14:58 | TTU: Tổng, Hoàn thành",
+            "estimatedHours": 32,
+            "deadline": "2026-02-10T23:59:59Z",
+            "priority": "HIGH",
+            "dependencies": [],
+            "requiredSkills": [
+              "SOFTWARE_DEVELOPMENT",
+              "PROGRAMMING",
+              "PTSP_DOMAIN",
+              "API_INTEGRATION",
+              "FEATURE_ENHANCEMENT"
+            ],
+            "kpiImpacts": [
+              {
+                "kpiCode": "KPI_2026_01_PHATSINH",
+                "weight": 0.043478
+              },
+              {
+                "kpiCode": "KPI_2026_02_GOLIVE",
+                "weight": 0.055556
+              }
+            ]
+          },
+          {
+            "taskCode": "FIN2026PIV-85",
+            "taskName": "[C.1.2][VNPTLoyalty] Yêu cầu kết nối urbox của Vinaphone",
+            "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: PM.Confirm | KPI Labels: 2026.03.Trienkhai | Reporter: Nguyễn Thế Mạnh | Created: 1/27/2026 14:59 | TTU: Tổng, Đang thực hiện",
+            "estimatedHours": 16,
+            "deadline": "2026-04-15T23:59:59Z",
+            "priority": "HIGH",
+            "dependencies": [],
+            "requiredSkills": [
+              "SOFTWARE_DEVELOPMENT",
+              "PROGRAMMING",
+              "PTSP_DOMAIN",
+              "ADMIN_MODULE"
+            ],
+            "kpiImpacts": [
+              {
+                "kpiCode": "KPI_2026_03_TRIENKHAI",
+                "weight": 0.142857
+              }
+            ]
+          },
+          {
+            "taskCode": "FIN2026PIV-86",
+            "taskName": "[C.1.2][VNPTLoyalty] SMS cú pháp đăng ký nhận mã miễn phí chỉ áp dụng GOLF/PC/ CHECKIN gửi 9898 - bổ sung Logic",
+            "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.02.Golive | Reporter: Nguyễn Thế Mạnh | Created: 1/27/2026 15:21 | TTU: Tổng, Hoàn thành",
+            "estimatedHours": 16,
+            "deadline": "2026-02-05T23:59:59Z",
+            "priority": "HIGH",
+            "dependencies": [],
+            "requiredSkills": [
+              "SOFTWARE_DEVELOPMENT",
+              "PROGRAMMING",
+              "PTSP_DOMAIN",
+              "FEATURE_ENHANCEMENT",
+              "ADMIN_MODULE"
+            ],
+            "kpiImpacts": [
+              {
+                "kpiCode": "KPI_2026_02_GOLIVE",
+                "weight": 0.055556
+              }
+            ]
+          },
+          {
+            "taskCode": "FIN2026PIV-87",
+            "taskName": "[C.1.2][VNPTLoyalty] Map lại quà theo tài khoản phân quyền",
+            "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Pending | KPI Labels: 2026.02.Trienkhai, 2026.03.Golive | Reporter: Nguyễn Thế Mạnh | Created: 1/27/2026 15:23 | TTU: Tổng, Tạm dừng",
+            "estimatedHours": 16,
+            "deadline": "2026-03-05T23:59:59Z",
+            "priority": "HIGH",
+            "dependencies": [],
+            "requiredSkills": [
+              "SOFTWARE_DEVELOPMENT",
+              "PROGRAMMING",
+              "PTSP_DOMAIN",
+              "ADMIN_MODULE"
+            ],
+            "kpiImpacts": [
+              {
+                "kpiCode": "KPI_2026_02_TRIENKHAI",
+                "weight": 0.25
+              },
+              {
+                "kpiCode": "KPI_2026_03_GOLIVE",
+                "weight": 0.111111
+              }
+            ]
+          },
+          {
+            "taskCode": "FIN2026PIV-88",
+            "taskName": "[C.1.2][VNPTLoyalty] Tối ưu trải nghiệm đặc quyền của KH",
+            "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.02.Trienkhai, 2026.03.Golive | Reporter: Nguyễn Thế Mạnh | Created: 1/27/2026 15:29 | TTU: Tổng, Hoàn thành",
+            "estimatedHours": 16,
+            "deadline": "2026-03-19T23:59:59Z",
+            "priority": "HIGH",
+            "dependencies": [],
+            "requiredSkills": [
+              "SOFTWARE_DEVELOPMENT",
+              "PROGRAMMING",
+              "PTSP_DOMAIN"
+            ],
+            "kpiImpacts": [
+              {
+                "kpiCode": "KPI_2026_02_TRIENKHAI",
+                "weight": 0.25
+              },
+              {
+                "kpiCode": "KPI_2026_03_GOLIVE",
+                "weight": 0.111111
+              }
+            ]
+          },
+          {
+            "taskCode": "FIN2026PIV-89",
+            "taskName": "[C.1.2] Trên giao diện của MyVNPT khi ưu đãi đã cấp phát hết => Disable nút nhận ưu đãi",
+            "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.03.Trienkhai | Reporter: Nguyễn Thế Mạnh | Created: 1/27/2026 15:53 | TTU: Tổng, Hoàn thành",
+            "estimatedHours": 16,
+            "deadline": null,
+            "priority": "HIGH",
+            "dependencies": [],
+            "requiredSkills": [
+              "SOFTWARE_DEVELOPMENT",
+              "PROGRAMMING",
+              "PTSP_DOMAIN",
+              "MYVNPT",
+              "UI_UX_DESIGN"
+            ],
+            "kpiImpacts": [
+              {
+                "kpiCode": "KPI_2026_03_TRIENKHAI",
+                "weight": 0.142857
+              }
+            ]
+          },
+          {
+            "taskCode": "FIN2026PIV-90",
+            "taskName": "[C.1.2] Điều chỉnh thông tin \"bạn còn xxx lượt sử dụng\"",
+            "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: In Progress | KPI Labels: 2026.03.Golive, 2026.03.Trienkhai | Reporter: Nguyễn Thế Mạnh | Created: 1/27/2026 15:53 | TTU: Tổng, Đang thực hiện",
+            "estimatedHours": 16,
+            "deadline": "2026-03-31T23:59:59Z",
+            "priority": "HIGH",
+            "dependencies": [],
+            "requiredSkills": [
+              "SOFTWARE_DEVELOPMENT",
+              "PROGRAMMING",
+              "PTSP_DOMAIN"
+            ],
+            "kpiImpacts": [
+              {
+                "kpiCode": "KPI_2026_03_GOLIVE",
+                "weight": 0.111111
+              },
+              {
+                "kpiCode": "KPI_2026_03_TRIENKHAI",
+                "weight": 0.142857
+              }
+            ]
+          },
+          {
+            "taskCode": "FIN2026PIV-91",
+            "taskName": "[C.1.2] Hỗ trợ callbot tích hợp APIs đổi điểm gói cước",
+            "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.02.Golive | Reporter: Nguyễn Thế Mạnh | Created: 1/28/2026 9:57 | TTU: Tổng, Hoàn thành",
+            "estimatedHours": 16,
+            "deadline": "2026-02-05T23:59:59Z",
+            "priority": "HIGH",
+            "dependencies": [],
+            "requiredSkills": [
+              "SOFTWARE_DEVELOPMENT",
+              "PROGRAMMING",
+              "PTSP_DOMAIN",
+              "API_INTEGRATION"
+            ],
+            "kpiImpacts": [
+              {
+                "kpiCode": "KPI_2026_02_GOLIVE",
+                "weight": 0.055556
+              }
+            ]
+          },
+          {
+            "taskCode": "FIN2026PIV-109",
+            "taskName": "[C.1] Công cụ quản lý lịch sử tin nhắn MO",
+            "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.02.Golive | Reporter: Nguyễn Thế Mạnh | Created: 12/29/2025 15:00 | TTU: Tổng, Hoàn thành",
+            "estimatedHours": 32,
+            "deadline": "2026-02-10T23:59:59Z",
+            "priority": "HIGH",
+            "dependencies": [],
+            "requiredSkills": [
+              "SOFTWARE_DEVELOPMENT",
+              "PROGRAMMING",
+              "PTSP_DOMAIN"
+            ],
+            "kpiImpacts": [
+              {
+                "kpiCode": "KPI_2026_02_GOLIVE",
+                "weight": 0.055556
+              }
+            ]
+          },
+          {
+            "taskCode": "FIN2026PIV-111",
+            "taskName": "[C.1] Hỗ trợ đẩy dữ liệu từ hệ thống Vinaphone Plus sang Datalake",
+            "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | Sprint: Sprint 1 (05/01 - 09/01) | KPI Labels: 2026.01.Trienkhai, 2026.02.Golive | Reporter: Nguyễn Thế Mạnh | Created: 12/31/2025 16:13 | TTU: Tổng, Hoàn thành",
+            "estimatedHours": 16,
+            "deadline": "2026-02-10T23:59:59Z",
+            "priority": "HIGH",
+            "dependencies": [],
+            "requiredSkills": [
+              "SOFTWARE_DEVELOPMENT",
+              "PROGRAMMING",
+              "PTSP_DOMAIN"
+            ],
+            "kpiImpacts": [
+              {
+                "kpiCode": "KPI_2026_01_TRIENKHAI",
+                "weight": 0.2
+              },
+              {
+                "kpiCode": "KPI_2026_02_GOLIVE",
+                "weight": 0.055556
+              }
+            ]
+          },
+          {
+            "taskCode": "FIN2026PIV-112",
+            "taskName": "[C.1] Công cụ báo cáo đổi điểm VETC",
+            "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.01.Golive, 2026.01.Phatsinh | Reporter: Nguyễn Thế Mạnh | Created: 1/8/2026 11:50 | TTU: Tổng, Hoàn thành",
+            "estimatedHours": 8,
+            "deadline": "2026-01-31T23:59:59Z",
+            "priority": "MEDIUM",
+            "dependencies": [],
+            "requiredSkills": [
+              "SOFTWARE_DEVELOPMENT",
+              "PROGRAMMING",
+              "PTSP_DOMAIN"
+            ],
+            "kpiImpacts": [
+              {
+                "kpiCode": "KPI_2026_01_GOLIVE",
+                "weight": 0.05
+              },
+              {
+                "kpiCode": "KPI_2026_01_PHATSINH",
+                "weight": 0.043478
+              }
+            ]
+          },
+          {
+            "taskCode": "FIN2026PIV-113",
+            "taskName": "[C.1] Nâng cấp báo cáo BC02, BC10",
+            "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.01.Golive, 2026.01.Phatsinh, 2026.01.Trienkhai | Reporter: Nguyễn Thế Mạnh | Created: 1/8/2026 11:34 | TTU: Tổng, Hoàn thành",
+            "estimatedHours": 16,
+            "deadline": "2026-01-31T23:59:59Z",
+            "priority": "HIGH",
+            "dependencies": [],
+            "requiredSkills": [
+              "SOFTWARE_DEVELOPMENT",
+              "PROGRAMMING",
+              "PTSP_DOMAIN",
+              "FEATURE_ENHANCEMENT"
+            ],
+            "kpiImpacts": [
+              {
+                "kpiCode": "KPI_2026_01_GOLIVE",
+                "weight": 0.05
+              },
+              {
+                "kpiCode": "KPI_2026_01_PHATSINH",
+                "weight": 0.043478
+              },
+              {
+                "kpiCode": "KPI_2026_01_TRIENKHAI",
+                "weight": 0.2
+              }
+            ]
+          },
+          {
+            "taskCode": "FIN2026PIV-114",
+            "taskName": "[C.1] Nâng cấp công cụ Cấp phát quà theo chiến dịch",
+            "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.01.Phatsinh, 2026.02.Golive | Reporter: Nguyễn Thế Mạnh | Created: 1/6/2026 16:06 | TTU: Tổng, Hoàn thành",
+            "estimatedHours": 32,
+            "deadline": "2026-02-10T23:59:59Z",
+            "priority": "HIGH",
+            "dependencies": [],
+            "requiredSkills": [
+              "SOFTWARE_DEVELOPMENT",
+              "PROGRAMMING",
+              "PTSP_DOMAIN",
+              "FEATURE_ENHANCEMENT"
+            ],
+            "kpiImpacts": [
+              {
+                "kpiCode": "KPI_2026_01_PHATSINH",
+                "weight": 0.043478
+              },
+              {
+                "kpiCode": "KPI_2026_02_GOLIVE",
+                "weight": 0.055556
+              }
+            ]
+          },
+          {
+            "taskCode": "FIN2026PIV-117",
+            "taskName": "[C.1] Bổ sung kịch bản đổi ưu đãi, kích hoạt mã ưu đãi bằng số thẻ",
+            "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.01.Phatsinh, 2026.02.Golive | Reporter: Nguyễn Thế Mạnh | Created: 12/24/2025 10:29 | TTU: Tổng, Hoàn thành",
+            "estimatedHours": 32,
+            "deadline": "2026-02-16T23:59:59Z",
+            "priority": "HIGH",
+            "dependencies": [],
+            "requiredSkills": [
+              "SOFTWARE_DEVELOPMENT",
+              "PROGRAMMING",
+              "PTSP_DOMAIN",
+              "FEATURE_ENHANCEMENT"
+            ],
+            "kpiImpacts": [
+              {
+                "kpiCode": "KPI_2026_01_PHATSINH",
+                "weight": 0.043478
+              },
+              {
+                "kpiCode": "KPI_2026_02_GOLIVE",
+                "weight": 0.055556
+              }
+            ]
+          },
+          {
+            "taskCode": "FIN2026PIV-150",
+            "taskName": "[C.1.2] Nâng cấp logic đổi gói cước timeout",
+            "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.02.Golive, 2026.02.PhatSinh | Reporter: Nguyễn Thế Mạnh | Created: 2/3/2026 9:56 | TTU: Tổng, Hoàn thành",
+            "estimatedHours": 16,
+            "deadline": "2026-02-10T23:59:59Z",
+            "priority": "HIGH",
+            "dependencies": [],
+            "requiredSkills": [
+              "SOFTWARE_DEVELOPMENT",
+              "PROGRAMMING",
+              "PTSP_DOMAIN",
+              "FEATURE_ENHANCEMENT"
+            ],
+            "kpiImpacts": [
+              {
+                "kpiCode": "KPI_2026_02_GOLIVE",
+                "weight": 0.055556
+              },
+              {
+                "kpiCode": "KPI_2026_02_PHATSINH",
+                "weight": 0.5
+              }
+            ]
+          },
+          {
+            "taskCode": "FIN2026PIV-153",
+            "taskName": "[C.1.1] Nâng cấp CMS",
+            "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.02.Golive, 2026.02.PhatSinh | Reporter: Nguyễn Thế Mạnh | Created: 2/3/2026 13:55 | TTU: Tổng, Hoàn thành",
+            "estimatedHours": 16,
+            "deadline": "2026-02-10T23:59:59Z",
+            "priority": "HIGH",
+            "dependencies": [],
+            "requiredSkills": [
+              "SOFTWARE_DEVELOPMENT",
+              "PROGRAMMING",
+              "PTSP_DOMAIN",
+              "CMS",
+              "FEATURE_ENHANCEMENT"
+            ],
+            "kpiImpacts": [
+              {
+                "kpiCode": "KPI_2026_02_GOLIVE",
+                "weight": 0.055556
+              },
+              {
+                "kpiCode": "KPI_2026_02_PHATSINH",
+                "weight": 0.5
+              }
+            ]
+          },
+          {
+            "taskCode": "FIN2026PIV-154",
+            "taskName": "[C.1] Hỗ trợ đẩy dữ liệu từ hệ thống Vinaphone Plus sang Datalake Phase 2",
+            "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.03.Golive | Reporter: Nguyễn Thế Mạnh | Created: 2/3/2026 14:33 | TTU: Tổng, Hoàn thành",
+            "estimatedHours": 16,
+            "deadline": "2026-03-19T23:59:59Z",
+            "priority": "HIGH",
+            "dependencies": [],
+            "requiredSkills": [
+              "SOFTWARE_DEVELOPMENT",
+              "PROGRAMMING",
+              "PTSP_DOMAIN"
+            ],
+            "kpiImpacts": [
+              {
+                "kpiCode": "KPI_2026_03_GOLIVE",
+                "weight": 0.111111
+              }
+            ]
+          },
+          {
+            "taskCode": "FIN2026PIV-179",
+            "taskName": "[C.1] Chuyển trạng thái của mã ưu đãi - Bổ sung thông tin người đổi hộ",
+            "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.03.Golive | Reporter: Nguyễn Thế Mạnh | Created: 2/25/2026 10:09 | TTU: Tổng, Hoàn thành",
+            "estimatedHours": 32,
+            "deadline": "2026-03-19T23:59:59Z",
+            "priority": "HIGH",
+            "dependencies": [],
+            "requiredSkills": [
+              "SOFTWARE_DEVELOPMENT",
+              "PROGRAMMING",
+              "PTSP_DOMAIN",
+              "FEATURE_ENHANCEMENT"
+            ],
+            "kpiImpacts": [
+              {
+                "kpiCode": "KPI_2026_03_GOLIVE",
+                "weight": 0.111111
+              }
+            ]
+          },
+          {
+            "taskCode": "FIN2026PIV-180",
+            "taskName": "[C.1] Chương trình khuyến mại VNP Plus trên MyVNPT",
+            "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: In Progress | KPI Labels: 2026.02.Trienkhai, 2026.03.Golive | Reporter: Nguyễn Thế Mạnh | Created: 2/25/2026 10:12 | TTU: Tổng, Đang thực hiện",
+            "estimatedHours": 16,
+            "deadline": "2026-03-31T23:59:59Z",
+            "priority": "HIGH",
+            "dependencies": [],
+            "requiredSkills": [
+              "SOFTWARE_DEVELOPMENT",
+              "PROGRAMMING",
+              "PTSP_DOMAIN",
+              "MYVNPT",
+              "ADMIN_MODULE"
+            ],
+            "kpiImpacts": [
+              {
+                "kpiCode": "KPI_2026_02_TRIENKHAI",
+                "weight": 0.25
+              },
+              {
+                "kpiCode": "KPI_2026_03_GOLIVE",
+                "weight": 0.111111
+              }
+            ]
+          },
+          {
+            "taskCode": "FIN2026PIV-181",
+            "taskName": "[C.1] Tối ưu trải nghiệm đặc quyền của KH",
+            "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: In Progress | KPI Labels: 2026.03.Trienkhai | Reporter: Nguyễn Thế Mạnh | Created: 2/25/2026 10:20 | TTU: Tổng, Đang thực hiện",
+            "estimatedHours": 32,
+            "deadline": "2026-04-16T23:59:59Z",
+            "priority": "HIGH",
+            "dependencies": [],
+            "requiredSkills": [
+              "SOFTWARE_DEVELOPMENT",
+              "PROGRAMMING",
+              "PTSP_DOMAIN"
+            ],
+            "kpiImpacts": [
+              {
+                "kpiCode": "KPI_2026_03_TRIENKHAI",
+                "weight": 0.142857
+              }
+            ]
+          },
+          {
+            "taskCode": "FIN2026PIV-182",
+            "taskName": "[C.1] Bổ sung tổng số lượt sử dụng của ưu đãi đặc quyền",
+            "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: In Progress | KPI Labels: 2026.03.Trienkhai | Reporter: Nguyễn Thế Mạnh | Created: 2/25/2026 10:25 | TTU: Tổng, Đang thực hiện",
+            "estimatedHours": 32,
+            "deadline": "2026-04-16T23:59:59Z",
+            "priority": "HIGH",
+            "dependencies": [],
+            "requiredSkills": [
+              "SOFTWARE_DEVELOPMENT",
+              "PROGRAMMING",
+              "PTSP_DOMAIN",
+              "FEATURE_ENHANCEMENT"
+            ],
+            "kpiImpacts": [
+              {
+                "kpiCode": "KPI_2026_03_TRIENKHAI",
+                "weight": 0.142857
+              }
+            ]
+          },
+          {
+            "taskCode": "FIN2026PIV-222",
+            "taskName": "[C.1] Nâng cấp công cụ Hủy ưu đãi",
+            "description": "Project: [Fin2026] Platform In VNPT | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.03.Phatsinh, 2026.03.Trienkhai | Reporter: Hoàng Thanh Thủy | Created: 3/11/2026 16:32 | TTU: Tổng, Hoàn thành",
+            "estimatedHours": 16,
+            "deadline": "2026-03-19T23:59:59Z",
+            "priority": "HIGH",
+            "dependencies": [],
+            "requiredSkills": [
+              "SOFTWARE_DEVELOPMENT",
+              "PROGRAMMING",
+              "PTSP_DOMAIN",
+              "FEATURE_ENHANCEMENT"
+            ],
+            "kpiImpacts": [
+              {
+                "kpiCode": "KPI_2026_03_PHATSINH",
+                "weight": 1.0
+              },
+              {
+                "kpiCode": "KPI_2026_03_TRIENKHAI",
+                "weight": 0.142857
+              }
+            ]
+          },
+          {
+            "taskCode": "FIN2026VM-129",
+            "taskName": "[BSS_LOYALTY] Công cụ hỗ trợ hủy ưu đãi",
+            "description": "Project: [Fin2026] VNPT Money | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | Sprint: Sprint 1 (05/01 - 09/01) | KPI Labels: 2026.01.Golive, 2026.01.Trienkhai | Reporter: Hoàng Thanh Thủy | Created: 12/26/2025 8:43 | TTU: Tổng, Hoàn thành",
+            "estimatedHours": 32,
+            "deadline": null,
+            "priority": "HIGH",
+            "dependencies": [],
+            "requiredSkills": [
+              "SOFTWARE_DEVELOPMENT",
+              "PROGRAMMING",
+              "PTSP_DOMAIN"
+            ],
+            "kpiImpacts": [
+              {
+                "kpiCode": "KPI_2026_01_GOLIVE",
+                "weight": 0.05
+              },
+              {
+                "kpiCode": "KPI_2026_01_TRIENKHAI",
+                "weight": 0.2
+              }
+            ]
+          },
+          {
+            "taskCode": "FIN2026VM-131",
+            "taskName": "[C.1] Nâng cấp công cụ Thông tin ưu đãi hội viên",
+            "description": "Project: [Fin2026] VNPT Money | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | Sprint: Sprint 1 (05/01 - 09/01) | KPI Labels: 2026.01.Golive | Reporter: Trần Thị Hương Giang | Created: 12/29/2025 15:09 | TTU: Tổng, Hoàn thành",
+            "estimatedHours": 32,
+            "deadline": null,
+            "priority": "HIGH",
+            "dependencies": [],
+            "requiredSkills": [
+              "SOFTWARE_DEVELOPMENT",
+              "PROGRAMMING",
+              "PTSP_DOMAIN",
+              "FEATURE_ENHANCEMENT"
+            ],
+            "kpiImpacts": [
+              {
+                "kpiCode": "KPI_2026_01_GOLIVE",
+                "weight": 0.05
+              }
+            ]
+          },
+          {
+            "taskCode": "FIN2026VM-150",
+            "taskName": "[C.1] Nâng cấp API cấp cho đối tác CCBS: bổ sung logic tạo user tự động",
+            "description": "Project: [Fin2026] VNPT Money | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | Sprint: Sprint 1 (05/01 - 09/01) | KPI Labels: 2026.01.Golive | Reporter: Trần Thị Hương Giang | Created: 12/30/2025 16:16 | TTU: Tổng, Hoàn thành",
+            "estimatedHours": 32,
+            "deadline": "2026-01-06T23:59:59Z",
+            "priority": "HIGH",
+            "dependencies": [],
+            "requiredSkills": [
+              "SOFTWARE_DEVELOPMENT",
+              "PROGRAMMING",
+              "PTSP_DOMAIN",
+              "API_INTEGRATION",
+              "FEATURE_ENHANCEMENT"
+            ],
+            "kpiImpacts": [
+              {
+                "kpiCode": "KPI_2026_01_GOLIVE",
+                "weight": 0.05
+              }
+            ]
+          },
+          {
+            "taskCode": "FIN2026VM-172",
+            "taskName": "[C.1] Dựng mới công cụ quản lý danh mục đồng bộ, hệ thống đồng bộ, bảng in_dongbo_hethongtichhop",
+            "description": "Project: [Fin2026] VNPT Money | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.01.Golive, 2026.01.Phatsinh | Reporter: Nguyễn Thế Mạnh | Created: 12/31/2025 17:03 | TTU: Tổng, Hoàn thành",
+            "estimatedHours": 32,
+            "deadline": "2026-01-30T23:59:59Z",
+            "priority": "HIGH",
+            "dependencies": [],
+            "requiredSkills": [
+              "SOFTWARE_DEVELOPMENT",
+              "PROGRAMMING",
+              "PTSP_DOMAIN"
+            ],
+            "kpiImpacts": [
+              {
+                "kpiCode": "KPI_2026_01_GOLIVE",
+                "weight": 0.05
+              },
+              {
+                "kpiCode": "KPI_2026_01_PHATSINH",
+                "weight": 0.043478
+              }
+            ]
+          },
+          {
+            "taskCode": "FIN2026VM-189",
+            "taskName": "[C.1.2]Nâng cấp công cụ luồng giao vận EMS",
+            "description": "Project: [Fin2026] VNPT Money | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.01.Golive, 2026.01.Phatsinh | Reporter: Trần Ngọc Anh | Created: 1/5/2026 18:32 | TTU: Tổng, Hoàn thành",
+            "estimatedHours": 32,
+            "deadline": "2026-01-15T23:59:59Z",
+            "priority": "HIGH",
+            "dependencies": [],
+            "requiredSkills": [
+              "SOFTWARE_DEVELOPMENT",
+              "PROGRAMMING",
+              "PTSP_DOMAIN",
+              "FEATURE_ENHANCEMENT"
+            ],
+            "kpiImpacts": [
+              {
+                "kpiCode": "KPI_2026_01_GOLIVE",
+                "weight": 0.05
+              },
+              {
+                "kpiCode": "KPI_2026_01_PHATSINH",
+                "weight": 0.043478
+              }
+            ]
+          },
+          {
+            "taskCode": "FIN2026VM-206",
+            "taskName": "[C.1] Nâng cấp logic xác thực OTP cho luồng: đăng ký, tặng điểm, hủy hội viên",
+            "description": "Project: [Fin2026] VNPT Money | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.01.Golive, 2026.01.Phatsinh | Reporter: Trần Thị Hương Giang | Created: 1/8/2026 14:59 | TTU: Tổng, Hoàn thành",
+            "estimatedHours": 32,
+            "deadline": null,
+            "priority": "HIGH",
+            "dependencies": [],
+            "requiredSkills": [
+              "SOFTWARE_DEVELOPMENT",
+              "PROGRAMMING",
+              "PTSP_DOMAIN",
+              "FEATURE_ENHANCEMENT"
+            ],
+            "kpiImpacts": [
+              {
+                "kpiCode": "KPI_2026_01_GOLIVE",
+                "weight": 0.05
+              },
+              {
+                "kpiCode": "KPI_2026_01_PHATSINH",
+                "weight": 0.043478
+              }
+            ]
+          },
+          {
+            "taskCode": "FIN2026VM-208",
+            "taskName": "[C.1] Xử lý lưu trữ thông tin sau khi kích hoạt mã ưu đãi: cửa hàng áp dụng",
+            "description": "Project: [Fin2026] VNPT Money | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.01.Golive, 2026.01.Phatsinh | Reporter: Trần Thị Hương Giang | Created: 1/8/2026 15:56 | TTU: Tổng, Hoàn thành",
+            "estimatedHours": 32,
+            "deadline": "2026-01-30T23:59:59Z",
+            "priority": "HIGH",
+            "dependencies": [],
+            "requiredSkills": [
+              "SOFTWARE_DEVELOPMENT",
+              "PROGRAMMING",
+              "PTSP_DOMAIN"
+            ],
+            "kpiImpacts": [
+              {
+                "kpiCode": "KPI_2026_01_GOLIVE",
+                "weight": 0.05
+              },
+              {
+                "kpiCode": "KPI_2026_01_PHATSINH",
+                "weight": 0.043478
+              }
+            ]
+          },
+          {
+            "taskCode": "FIN2026VM-211",
+            "taskName": "[C.1] Nâng cấp DESCRIPTION_FIELD_RULE_Quy tắc cấu hình trường Description UAH",
+            "description": "Project: [Fin2026] VNPT Money | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.01.Golive, 2026.01.Phatsinh | Reporter: Nguyễn Thế Mạnh | Created: 1/9/2026 14:10 | TTU: Tổng, Hoàn thành",
+            "estimatedHours": 32,
+            "deadline": "2026-01-30T23:59:59Z",
+            "priority": "HIGH",
+            "dependencies": [],
+            "requiredSkills": [
+              "SOFTWARE_DEVELOPMENT",
+              "PROGRAMMING",
+              "PTSP_DOMAIN",
+              "FEATURE_ENHANCEMENT"
+            ],
+            "kpiImpacts": [
+              {
+                "kpiCode": "KPI_2026_01_GOLIVE",
+                "weight": 0.05
+              },
+              {
+                "kpiCode": "KPI_2026_01_PHATSINH",
+                "weight": 0.043478
+              }
+            ]
+          },
+          {
+            "taskCode": "FIN2026VM-218",
+            "taskName": "[C.1.] [Core + CMS] Nâng cấp công cụ hoàn điểm trên hệ thống Loyalty V+",
+            "description": "Project: [Fin2026] VNPT Money | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.01.Golive, 2026.01.Phatsinh | Reporter: Đinh Thị Mai Chi | Created: 1/10/2026 14:58 | TTU: Tổng, Hoàn thành",
+            "estimatedHours": 16,
+            "deadline": "2026-01-23T23:59:59Z",
+            "priority": "HIGH",
+            "dependencies": [],
+            "requiredSkills": [
+              "SOFTWARE_DEVELOPMENT",
+              "PROGRAMMING",
+              "PTSP_DOMAIN",
+              "CMS",
+              "FEATURE_ENHANCEMENT"
+            ],
+            "kpiImpacts": [
+              {
+                "kpiCode": "KPI_2026_01_GOLIVE",
+                "weight": 0.05
+              },
+              {
+                "kpiCode": "KPI_2026_01_PHATSINH",
+                "weight": 0.043478
+              }
+            ]
+          },
+          {
+            "taskCode": "FIN2026VM-221",
+            "taskName": "[C.1] Nâng cấp báo cáo 06, 11, 24 trên CMS",
+            "description": "Project: [Fin2026] VNPT Money | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.01.Phatsinh, 2026.02.Golive | Reporter: Nguyễn Thế Mạnh | Created: 1/12/2026 10:05 | TTU: Tổng, Hoàn thành",
+            "estimatedHours": 32,
+            "deadline": "2026-02-26T23:59:59Z",
+            "priority": "HIGH",
+            "dependencies": [],
+            "requiredSkills": [
+              "SOFTWARE_DEVELOPMENT",
+              "PROGRAMMING",
+              "PTSP_DOMAIN",
+              "CMS",
+              "FEATURE_ENHANCEMENT"
+            ],
+            "kpiImpacts": [
+              {
+                "kpiCode": "KPI_2026_01_PHATSINH",
+                "weight": 0.043478
+              },
+              {
+                "kpiCode": "KPI_2026_02_GOLIVE",
+                "weight": 0.055556
+              }
+            ]
+          },
+          {
+            "taskCode": "FIN2026VM-225",
+            "taskName": "[C.1] Nâng cấp công cụ Quản lý User",
+            "description": "Project: [Fin2026] VNPT Money | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.01.Golive, 2026.01.Phatsinh | Reporter: Trần Thị Hương Giang | Created: 1/12/2026 16:06 | TTU: Tổng, Hoàn thành",
+            "estimatedHours": 32,
+            "deadline": "2026-01-30T23:59:59Z",
+            "priority": "HIGH",
+            "dependencies": [],
+            "requiredSkills": [
+              "SOFTWARE_DEVELOPMENT",
+              "PROGRAMMING",
+              "PTSP_DOMAIN",
+              "FEATURE_ENHANCEMENT"
+            ],
+            "kpiImpacts": [
+              {
+                "kpiCode": "KPI_2026_01_GOLIVE",
+                "weight": 0.05
+              },
+              {
+                "kpiCode": "KPI_2026_01_PHATSINH",
+                "weight": 0.043478
+              }
+            ]
+          },
+          {
+            "taskCode": "FIN2026VM-262",
+            "taskName": "[C.1] Nâng cấp API thông tin mã ưu đãi - API loyaltyManagement/action/getDetailRewardsByCode: productNumber = refCode",
+            "description": "Project: [Fin2026] VNPT Money | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.01.Phatsinh, 2026.02.Golive | Reporter: Nguyễn Thế Mạnh | Created: 1/20/2026 10:48 | TTU: Tổng, Hoàn thành",
+            "estimatedHours": 32,
+            "deadline": "2026-02-10T23:59:59Z",
+            "priority": "HIGH",
+            "dependencies": [],
+            "requiredSkills": [
+              "SOFTWARE_DEVELOPMENT",
+              "PROGRAMMING",
+              "PTSP_DOMAIN",
+              "API_INTEGRATION",
+              "FEATURE_ENHANCEMENT"
+            ],
+            "kpiImpacts": [
+              {
+                "kpiCode": "KPI_2026_01_PHATSINH",
+                "weight": 0.043478
+              },
+              {
+                "kpiCode": "KPI_2026_02_GOLIVE",
+                "weight": 0.055556
+              }
+            ]
+          },
+          {
+            "taskCode": "FIN2026VM-279",
+            "taskName": "[C1]- [Loyalty]-Tunning tiến trình thu hồi điểm hết hạn",
+            "description": "Project: [Fin2026] VNPT Money | Epic: [C.1] VNPT Loyalty Platform | Original status: Golive | KPI Labels: 2026.01.Golive, 2026.01.Phatsinh | Reporter: Mai Vân Anh | Created: 1/22/2026 10:55 | TTU: Tổng, Hoàn thành",
+            "estimatedHours": 16,
+            "deadline": "2026-02-10T23:59:59Z",
+            "priority": "HIGH",
+            "dependencies": [],
+            "requiredSkills": [
+              "SOFTWARE_DEVELOPMENT",
+              "PROGRAMMING",
+              "PTSP_DOMAIN"
+            ],
+            "kpiImpacts": [
+              {
+                "kpiCode": "KPI_2026_01_GOLIVE",
+                "weight": 0.05
+              },
+              {
+                "kpiCode": "KPI_2026_01_PHATSINH",
+                "weight": 0.043478
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/resources/batch",
+      "bodyFile": "t1_resources_batch_payload.json",
+      "body": {
+        "cycleId": "CYCLE_FIN2026_PIV",
+        "resources": [
+          {
+            "resourceId": "EMP_001",
+            "resourceName": "Nguyễn Thị Hồng Thảo",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "BUSINESS_ANALYSIS",
+                "level": "SENIOR"
+              },
+              {
+                "skillName": "REQUIREMENTS_ANALYSIS",
+                "level": "SENIOR"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "SENIOR"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 60.0
+          },
+          {
+            "resourceId": "EMP_002",
+            "resourceName": "Nguyễn Thị Sim",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "BUSINESS_ANALYSIS",
+                "level": "SENIOR"
+              },
+              {
+                "skillName": "REQUIREMENTS_ANALYSIS",
+                "level": "SENIOR"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "SENIOR"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 60.0
+          },
+          {
+            "resourceId": "EMP_003",
+            "resourceName": "Trần Ngọc Anh",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "BUSINESS_ANALYSIS",
+                "level": "JUNIOR"
+              },
+              {
+                "skillName": "REQUIREMENTS_ANALYSIS",
+                "level": "JUNIOR"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "JUNIOR"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 30.0
+          },
+          {
+            "resourceId": "EMP_004",
+            "resourceName": "Mai Vân Anh",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "BUSINESS_ANALYSIS",
+                "level": "JUNIOR"
+              },
+              {
+                "skillName": "REQUIREMENTS_ANALYSIS",
+                "level": "JUNIOR"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "JUNIOR"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 30.0
+          },
+          {
+            "resourceId": "EMP_005",
+            "resourceName": "Đỗ Thị Lan",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "BUSINESS_ANALYSIS",
+                "level": "JUNIOR"
+              },
+              {
+                "skillName": "REQUIREMENTS_ANALYSIS",
+                "level": "JUNIOR"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "JUNIOR"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 30.0
+          },
+          {
+            "resourceId": "EMP_006",
+            "resourceName": "Vũ Bích Ngọc",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "BUSINESS_ANALYSIS",
+                "level": "JUNIOR"
+              },
+              {
+                "skillName": "REQUIREMENTS_ANALYSIS",
+                "level": "JUNIOR"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "JUNIOR"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 30.0
+          },
+          {
+            "resourceId": "EMP_007",
+            "resourceName": "Đào Thị Nhinh",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "BUSINESS_ANALYSIS",
+                "level": "INTERMEDIATE"
+              },
+              {
+                "skillName": "REQUIREMENTS_ANALYSIS",
+                "level": "INTERMEDIATE"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "INTERMEDIATE"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 45.0
+          },
+          {
+            "resourceId": "EMP_008",
+            "resourceName": "Đinh Thị Mai Chi",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "BUSINESS_ANALYSIS",
+                "level": "INTERMEDIATE"
+              },
+              {
+                "skillName": "REQUIREMENTS_ANALYSIS",
+                "level": "INTERMEDIATE"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "INTERMEDIATE"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 45.0
+          },
+          {
+            "resourceId": "EMP_009",
+            "resourceName": "Nguyễn Hương Giang",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "BUSINESS_ANALYSIS",
+                "level": "INTERMEDIATE"
+              },
+              {
+                "skillName": "REQUIREMENTS_ANALYSIS",
+                "level": "INTERMEDIATE"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "INTERMEDIATE"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 45.0
+          },
+          {
+            "resourceId": "EMP_010",
+            "resourceName": "Nguyễn Mai Linh",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "BUSINESS_ANALYSIS",
+                "level": "INTERMEDIATE"
+              },
+              {
+                "skillName": "REQUIREMENTS_ANALYSIS",
+                "level": "INTERMEDIATE"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "INTERMEDIATE"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 45.0
+          },
+          {
+            "resourceId": "EMP_011",
+            "resourceName": "Hoàng Thanh Thủy",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "BUSINESS_ANALYSIS",
+                "level": "INTERMEDIATE"
+              },
+              {
+                "skillName": "REQUIREMENTS_ANALYSIS",
+                "level": "INTERMEDIATE"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "INTERMEDIATE"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 45.0
+          },
+          {
+            "resourceId": "EMP_012",
+            "resourceName": "Phạm Phúc Nhật",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "BUSINESS_ANALYSIS",
+                "level": "SENIOR"
+              },
+              {
+                "skillName": "REQUIREMENTS_ANALYSIS",
+                "level": "SENIOR"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "SENIOR"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 60.0
+          },
+          {
+            "resourceId": "EMP_013",
+            "resourceName": "Vương Thu Hương",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "BUSINESS_ANALYSIS",
+                "level": "INTERMEDIATE"
+              },
+              {
+                "skillName": "REQUIREMENTS_ANALYSIS",
+                "level": "INTERMEDIATE"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "INTERMEDIATE"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 45.0
+          },
+          {
+            "resourceId": "EMP_014",
+            "resourceName": "Nguyễn Thị Thúy Hằng",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "BUSINESS_ANALYSIS",
+                "level": "INTERMEDIATE"
+              },
+              {
+                "skillName": "REQUIREMENTS_ANALYSIS",
+                "level": "INTERMEDIATE"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "INTERMEDIATE"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 45.0
+          },
+          {
+            "resourceId": "EMP_015",
+            "resourceName": "Trần Thị Hương Giang",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "BUSINESS_ANALYSIS",
+                "level": "INTERMEDIATE"
+              },
+              {
+                "skillName": "REQUIREMENTS_ANALYSIS",
+                "level": "INTERMEDIATE"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "INTERMEDIATE"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 45.0
+          },
+          {
+            "resourceId": "EMP_016",
+            "resourceName": "Thiều Minh Anh",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "BUSINESS_ANALYSIS",
+                "level": "SENIOR"
+              },
+              {
+                "skillName": "REQUIREMENTS_ANALYSIS",
+                "level": "SENIOR"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "SENIOR"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 60.0
+          },
+          {
+            "resourceId": "EMP_017",
+            "resourceName": "Nguyễn Linh Chi",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "BUSINESS_ANALYSIS",
+                "level": "SENIOR"
+              },
+              {
+                "skillName": "REQUIREMENTS_ANALYSIS",
+                "level": "SENIOR"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "SENIOR"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 60.0
+          },
+          {
+            "resourceId": "EMP_018",
+            "resourceName": "Nguyễn Thị Ngọc Ánh",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "BUSINESS_ANALYSIS",
+                "level": "SENIOR"
+              },
+              {
+                "skillName": "REQUIREMENTS_ANALYSIS",
+                "level": "SENIOR"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "SENIOR"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 60.0
+          },
+          {
+            "resourceId": "EMP_019",
+            "resourceName": "Nguyễn Mạnh Hùng",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "PROJECT_MANAGEMENT",
+                "level": "JUNIOR"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "JUNIOR"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 30.0
+          },
+          {
+            "resourceId": "EMP_020",
+            "resourceName": "Nguyễn Thế Mạnh",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "PRODUCT_DEVELOPMENT",
+                "level": "JUNIOR"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "JUNIOR"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 30.0
+          },
+          {
+            "resourceId": "EMP_021",
+            "resourceName": "Trần Thị Ngọc Lan",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "PRODUCT_DEVELOPMENT",
+                "level": "INTERMEDIATE"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "INTERMEDIATE"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 45.0
+          },
+          {
+            "resourceId": "EMP_022",
+            "resourceName": "Nguyễn Nhật Linh",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "PRODUCT_DEVELOPMENT",
+                "level": "INTERMEDIATE"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "INTERMEDIATE"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 45.0
+          },
+          {
+            "resourceId": "EMP_023",
+            "resourceName": "Đoàn Thùy Dương",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "PRODUCT_DEVELOPMENT",
+                "level": "JUNIOR"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "JUNIOR"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 30.0
+          },
+          {
+            "resourceId": "EMP_024",
+            "resourceName": "Vũ Mạnh Nam",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "PRODUCT_DEVELOPMENT",
+                "level": "INTERMEDIATE"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "INTERMEDIATE"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 45.0
+          },
+          {
+            "resourceId": "EMP_025",
+            "resourceName": "Bùi Mai Hương",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "PRODUCT_DEVELOPMENT",
+                "level": "JUNIOR"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "JUNIOR"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 30.0
+          },
+          {
+            "resourceId": "EMP_026",
+            "resourceName": "Lê Thảo Hương",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "UI_UX_DESIGN",
+                "level": "JUNIOR"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "JUNIOR"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 30.0
+          },
+          {
+            "resourceId": "EMP_027",
+            "resourceName": "Nguyễn Thị Hải Phượng",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "UI_UX_DESIGN",
+                "level": "JUNIOR"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "JUNIOR"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 30.0
+          },
+          {
+            "resourceId": "EMP_028",
+            "resourceName": "Phan Thị Khánh Linh PTSP",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "UI_UX_DESIGN",
+                "level": "INTERMEDIATE"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "INTERMEDIATE"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 45.0
+          },
+          {
+            "resourceId": "EMP_029",
+            "resourceName": "Nguyễn Mạnh Hùng (D)",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "SOFTWARE_DEVELOPMENT",
+                "level": "SENIOR"
+              },
+              {
+                "skillName": "PROGRAMMING",
+                "level": "SENIOR"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "SENIOR"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 60.0
+          },
+          {
+            "resourceId": "EMP_030",
+            "resourceName": "Nguyễn Thanh Tùng",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "SOFTWARE_DEVELOPMENT",
+                "level": "SENIOR"
+              },
+              {
+                "skillName": "PROGRAMMING",
+                "level": "SENIOR"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "SENIOR"
+              }
+            ],
+            "currentLoad": 1256,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 60.0
+          },
+          {
+            "resourceId": "EMP_031",
+            "resourceName": "Trần Minh Tuấn",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "SOFTWARE_DEVELOPMENT",
+                "level": "SENIOR"
+              },
+              {
+                "skillName": "PROGRAMMING",
+                "level": "SENIOR"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "SENIOR"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 60.0
+          },
+          {
+            "resourceId": "EMP_032",
+            "resourceName": "Nguyễn Anh Đức",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "SOFTWARE_DEVELOPMENT",
+                "level": "JUNIOR"
+              },
+              {
+                "skillName": "PROGRAMMING",
+                "level": "JUNIOR"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "JUNIOR"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 30.0
+          },
+          {
+            "resourceId": "EMP_033",
+            "resourceName": "Nguyễn Khắc Lập",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "SOFTWARE_DEVELOPMENT",
+                "level": "JUNIOR"
+              },
+              {
+                "skillName": "PROGRAMMING",
+                "level": "JUNIOR"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "JUNIOR"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 30.0
+          },
+          {
+            "resourceId": "EMP_034",
+            "resourceName": "Vũ Minh Thảo",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "SOFTWARE_DEVELOPMENT",
+                "level": "JUNIOR"
+              },
+              {
+                "skillName": "PROGRAMMING",
+                "level": "JUNIOR"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "JUNIOR"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 30.0
+          },
+          {
+            "resourceId": "EMP_035",
+            "resourceName": "Lê Anh Vũ",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "SOFTWARE_DEVELOPMENT",
+                "level": "JUNIOR"
+              },
+              {
+                "skillName": "PROGRAMMING",
+                "level": "JUNIOR"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "JUNIOR"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 30.0
+          },
+          {
+            "resourceId": "EMP_036",
+            "resourceName": "Vũ Hoàng Minh",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "SOFTWARE_DEVELOPMENT",
+                "level": "INTERMEDIATE"
+              },
+              {
+                "skillName": "PROGRAMMING",
+                "level": "INTERMEDIATE"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "INTERMEDIATE"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 45.0
+          },
+          {
+            "resourceId": "EMP_037",
+            "resourceName": "Nguyễn Duy Lưu",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "SOFTWARE_DEVELOPMENT",
+                "level": "JUNIOR"
+              },
+              {
+                "skillName": "PROGRAMMING",
+                "level": "JUNIOR"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "JUNIOR"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 30.0
+          },
+          {
+            "resourceId": "EMP_038",
+            "resourceName": "Lê Việt Linh",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "SOFTWARE_DEVELOPMENT",
+                "level": "JUNIOR"
+              },
+              {
+                "skillName": "PROGRAMMING",
+                "level": "JUNIOR"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "JUNIOR"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 30.0
+          },
+          {
+            "resourceId": "EMP_039",
+            "resourceName": "Nguyễn Hoàng Tâm",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "SOFTWARE_DEVELOPMENT",
+                "level": "INTERMEDIATE"
+              },
+              {
+                "skillName": "PROGRAMMING",
+                "level": "INTERMEDIATE"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "INTERMEDIATE"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 45.0
+          },
+          {
+            "resourceId": "EMP_040",
+            "resourceName": "Chu Công Tùng",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "SOFTWARE_DEVELOPMENT",
+                "level": "INTERMEDIATE"
+              },
+              {
+                "skillName": "PROGRAMMING",
+                "level": "INTERMEDIATE"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "INTERMEDIATE"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 45.0
+          },
+          {
+            "resourceId": "EMP_041",
+            "resourceName": "Nguyễn Văn Thanh",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "SOFTWARE_DEVELOPMENT",
+                "level": "INTERMEDIATE"
+              },
+              {
+                "skillName": "PROGRAMMING",
+                "level": "INTERMEDIATE"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "INTERMEDIATE"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 45.0
+          },
+          {
+            "resourceId": "EMP_042",
+            "resourceName": "Phạm Huy Long",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "SOFTWARE_DEVELOPMENT",
+                "level": "INTERMEDIATE"
+              },
+              {
+                "skillName": "PROGRAMMING",
+                "level": "INTERMEDIATE"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "INTERMEDIATE"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 45.0
+          },
+          {
+            "resourceId": "EMP_043",
+            "resourceName": "Nguyễn Tuấn Vĩ",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "SOFTWARE_DEVELOPMENT",
+                "level": "INTERMEDIATE"
+              },
+              {
+                "skillName": "PROGRAMMING",
+                "level": "INTERMEDIATE"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "INTERMEDIATE"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 45.0
+          },
+          {
+            "resourceId": "EMP_044",
+            "resourceName": "Tạ Quang Chính",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "SOFTWARE_DEVELOPMENT",
+                "level": "INTERMEDIATE"
+              },
+              {
+                "skillName": "PROGRAMMING",
+                "level": "INTERMEDIATE"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "INTERMEDIATE"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 45.0
+          },
+          {
+            "resourceId": "EMP_045",
+            "resourceName": "Nguyễn Đắc Đông",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "SOFTWARE_DEVELOPMENT",
+                "level": "INTERMEDIATE"
+              },
+              {
+                "skillName": "PROGRAMMING",
+                "level": "INTERMEDIATE"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "INTERMEDIATE"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 45.0
+          },
+          {
+            "resourceId": "EMP_046",
+            "resourceName": "Nguyễn Thị Loan",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "SOFTWARE_DEVELOPMENT",
+                "level": "INTERMEDIATE"
+              },
+              {
+                "skillName": "PROGRAMMING",
+                "level": "INTERMEDIATE"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "INTERMEDIATE"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 45.0
+          },
+          {
+            "resourceId": "EMP_047",
+            "resourceName": "Nguyễn Văn Quảng",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "SOFTWARE_DEVELOPMENT",
+                "level": "INTERMEDIATE"
+              },
+              {
+                "skillName": "PROGRAMMING",
+                "level": "INTERMEDIATE"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "INTERMEDIATE"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 45.0
+          },
+          {
+            "resourceId": "EMP_048",
+            "resourceName": "Nguyễn Minh Huấn",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "SOFTWARE_DEVELOPMENT",
+                "level": "SENIOR"
+              },
+              {
+                "skillName": "PROGRAMMING",
+                "level": "SENIOR"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "SENIOR"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 60.0
+          },
+          {
+            "resourceId": "EMP_049",
+            "resourceName": "Đỗ Văn Chiến",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "SOFTWARE_DEVELOPMENT",
+                "level": "INTERMEDIATE"
+              },
+              {
+                "skillName": "PROGRAMMING",
+                "level": "INTERMEDIATE"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "INTERMEDIATE"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 45.0
+          },
+          {
+            "resourceId": "EMP_050",
+            "resourceName": "Ngô Văn Trường",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "SOFTWARE_DEVELOPMENT",
+                "level": "INTERMEDIATE"
+              },
+              {
+                "skillName": "PROGRAMMING",
+                "level": "INTERMEDIATE"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "INTERMEDIATE"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 45.0
+          },
+          {
+            "resourceId": "EMP_051",
+            "resourceName": "Nguyễn Trọng Việt",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "SOFTWARE_DEVELOPMENT",
+                "level": "SENIOR"
+              },
+              {
+                "skillName": "PROGRAMMING",
+                "level": "SENIOR"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "SENIOR"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 60.0
+          },
+          {
+            "resourceId": "EMP_052",
+            "resourceName": "Phạm Duy Khánh",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "SOFTWARE_DEVELOPMENT",
+                "level": "SENIOR"
+              },
+              {
+                "skillName": "PROGRAMMING",
+                "level": "SENIOR"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "SENIOR"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 60.0
+          },
+          {
+            "resourceId": "EMP_053",
+            "resourceName": "Nguyễn Chí Trung",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "SOFTWARE_DEVELOPMENT",
+                "level": "SENIOR"
+              },
+              {
+                "skillName": "PROGRAMMING",
+                "level": "SENIOR"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "SENIOR"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 60.0
+          },
+          {
+            "resourceId": "EMP_054",
+            "resourceName": "Nguyễn Việt Anh",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "SOFTWARE_DEVELOPMENT",
+                "level": "SENIOR"
+              },
+              {
+                "skillName": "PROGRAMMING",
+                "level": "SENIOR"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "SENIOR"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 60.0
+          },
+          {
+            "resourceId": "EMP_055",
+            "resourceName": "Nguyễn Quang Hải",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "SOFTWARE_DEVELOPMENT",
+                "level": "SENIOR"
+              },
+              {
+                "skillName": "PROGRAMMING",
+                "level": "SENIOR"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "SENIOR"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 60.0
+          },
+          {
+            "resourceId": "EMP_056",
+            "resourceName": "Hoàng Hồng Quân",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "SOFTWARE_DEVELOPMENT",
+                "level": "SENIOR"
+              },
+              {
+                "skillName": "PROGRAMMING",
+                "level": "SENIOR"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "SENIOR"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 60.0
+          },
+          {
+            "resourceId": "EMP_057",
+            "resourceName": "Hồ Chí Thành",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "SOFTWARE_DEVELOPMENT",
+                "level": "SENIOR"
+              },
+              {
+                "skillName": "PROGRAMMING",
+                "level": "SENIOR"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "SENIOR"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 60.0
+          },
+          {
+            "resourceId": "EMP_058",
+            "resourceName": "Nguyễn Thu Huyền",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "QUALITY_MANAGEMENT",
+                "level": "INTERMEDIATE"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "INTERMEDIATE"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 45.0
+          },
+          {
+            "resourceId": "EMP_059",
+            "resourceName": "Bùi Thu Yến",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "TESTING",
+                "level": "INTERMEDIATE"
+              },
+              {
+                "skillName": "QUALITY_ASSURANCE",
+                "level": "INTERMEDIATE"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "INTERMEDIATE"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 45.0
+          },
+          {
+            "resourceId": "EMP_060",
+            "resourceName": "Nguyễn Thùy Duyên",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "TESTING",
+                "level": "INTERMEDIATE"
+              },
+              {
+                "skillName": "QUALITY_ASSURANCE",
+                "level": "INTERMEDIATE"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "INTERMEDIATE"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 45.0
+          },
+          {
+            "resourceId": "EMP_061",
+            "resourceName": "Đào Thanh Tú",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "TESTING",
+                "level": "INTERMEDIATE"
+              },
+              {
+                "skillName": "QUALITY_ASSURANCE",
+                "level": "INTERMEDIATE"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "INTERMEDIATE"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 45.0
+          },
+          {
+            "resourceId": "EMP_062",
+            "resourceName": "Nguyễn Thị Kiều Chinh",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "TESTING",
+                "level": "INTERMEDIATE"
+              },
+              {
+                "skillName": "QUALITY_ASSURANCE",
+                "level": "INTERMEDIATE"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "INTERMEDIATE"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 45.0
+          },
+          {
+            "resourceId": "EMP_063",
+            "resourceName": "Đào Bích Phương",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "TESTING",
+                "level": "INTERMEDIATE"
+              },
+              {
+                "skillName": "QUALITY_ASSURANCE",
+                "level": "INTERMEDIATE"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "INTERMEDIATE"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 45.0
+          },
+          {
+            "resourceId": "EMP_064",
+            "resourceName": "Nguyễn Thị Phương Hà",
+            "resourceType": "HUMAN",
+            "capacity": 160,
+            "skills": [
+              {
+                "skillName": "TESTING",
+                "level": "INTERMEDIATE"
+              },
+              {
+                "skillName": "QUALITY_ASSURANCE",
+                "level": "INTERMEDIATE"
+              },
+              {
+                "skillName": "PTSP_DOMAIN",
+                "level": "INTERMEDIATE"
+              }
+            ],
+            "currentLoad": 0,
+            "availability": [
+              {
+                "from": "2025-08-18T00:00:00Z",
+                "to": "2027-04-30T23:59:59Z",
+                "availableHours": 160
+              }
+            ],
+            "costPerHour": 45.0
+          }
+        ]
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/simulation/pre-assignment",
+      "bodyFile": "t1_pre_assignment_actual_payload.json",
+      "body": {
+        "cycleId": "CYCLE_FIN2026_PIV",
+        "scenarios": [
+          {
+            "scenarioId": "SC_ACTUAL_PTSP_001",
+            "scenarioName": "Phân công thực tế từ dữ liệu PTSP/Jira",
+            "assignments": [
+              {
+                "taskId": "TSK_001",
+                "resourceId": "EMP_030",
+                "allocatedHours": 16,
+                "startDate": "2025-12-26T09:39:00Z"
+              },
+              {
+                "taskId": "TSK_002",
+                "resourceId": "EMP_030",
+                "allocatedHours": 16,
+                "startDate": "2025-12-26T09:40:00Z"
+              },
+              {
+                "taskId": "TSK_003",
+                "resourceId": "EMP_030",
+                "allocatedHours": 8,
+                "startDate": "2025-12-26T09:41:00Z"
+              },
+              {
+                "taskId": "TSK_004",
+                "resourceId": "EMP_030",
+                "allocatedHours": 16,
+                "startDate": "2026-01-06T09:33:00Z"
+              },
+              {
+                "taskId": "TSK_005",
+                "resourceId": "EMP_030",
+                "allocatedHours": 16,
+                "startDate": "2026-01-06T09:35:00Z"
+              },
+              {
+                "taskId": "TSK_006",
+                "resourceId": "EMP_030",
+                "allocatedHours": 16,
+                "startDate": "2026-01-06T09:41:00Z"
+              },
+              {
+                "taskId": "TSK_007",
+                "resourceId": "EMP_030",
+                "allocatedHours": 16,
+                "startDate": "2026-01-06T09:44:00Z"
+              },
+              {
+                "taskId": "TSK_008",
+                "resourceId": "EMP_030",
+                "allocatedHours": 16,
+                "startDate": "2026-01-06T09:44:00Z"
+              },
+              {
+                "taskId": "TSK_009",
+                "resourceId": "EMP_030",
+                "allocatedHours": 16,
+                "startDate": "2026-01-06T09:49:00Z"
+              },
+              {
+                "taskId": "TSK_010",
+                "resourceId": "EMP_030",
+                "allocatedHours": 16,
+                "startDate": "2026-01-06T09:51:00Z"
+              },
+              {
+                "taskId": "TSK_011",
+                "resourceId": "EMP_030",
+                "allocatedHours": 8,
+                "startDate": "2026-01-07T10:30:00Z"
+              },
+              {
+                "taskId": "TSK_012",
+                "resourceId": "EMP_030",
+                "allocatedHours": 8,
+                "startDate": "2026-01-07T11:07:00Z"
+              },
+              {
+                "taskId": "TSK_013",
+                "resourceId": "EMP_030",
+                "allocatedHours": 8,
+                "startDate": "2025-08-18T13:53:00Z"
+              },
+              {
+                "taskId": "TSK_014",
+                "resourceId": "EMP_030",
+                "allocatedHours": 32,
+                "startDate": "2025-12-25T10:03:00Z"
+              },
+              {
+                "taskId": "TSK_015",
+                "resourceId": "EMP_030",
+                "allocatedHours": 16,
+                "startDate": "2025-12-30T16:12:00Z"
+              },
+              {
+                "taskId": "TSK_016",
+                "resourceId": "EMP_030",
+                "allocatedHours": 32,
+                "startDate": "2026-01-12T16:47:00Z"
+              },
+              {
+                "taskId": "TSK_017",
+                "resourceId": "EMP_030",
+                "allocatedHours": 32,
+                "startDate": "2026-01-12T16:51:00Z"
+              },
+              {
+                "taskId": "TSK_018",
+                "resourceId": "EMP_030",
+                "allocatedHours": 32,
+                "startDate": "2026-01-14T10:04:00Z"
+              },
+              {
+                "taskId": "TSK_019",
+                "resourceId": "EMP_030",
+                "allocatedHours": 32,
+                "startDate": "2026-01-15T14:17:00Z"
+              },
+              {
+                "taskId": "TSK_020",
+                "resourceId": "EMP_030",
+                "allocatedHours": 32,
+                "startDate": "2026-01-19T09:16:00Z"
+              },
+              {
+                "taskId": "TSK_021",
+                "resourceId": "EMP_030",
+                "allocatedHours": 32,
+                "startDate": "2026-01-21T15:49:00Z"
+              },
+              {
+                "taskId": "TSK_022",
+                "resourceId": "EMP_030",
+                "allocatedHours": 32,
+                "startDate": "2026-01-27T14:58:00Z"
+              },
+              {
+                "taskId": "TSK_023",
+                "resourceId": "EMP_030",
+                "allocatedHours": 16,
+                "startDate": "2026-01-27T14:59:00Z"
+              },
+              {
+                "taskId": "TSK_024",
+                "resourceId": "EMP_030",
+                "allocatedHours": 16,
+                "startDate": "2026-01-27T15:21:00Z"
+              },
+              {
+                "taskId": "TSK_025",
+                "resourceId": "EMP_030",
+                "allocatedHours": 16,
+                "startDate": "2026-01-27T15:23:00Z"
+              },
+              {
+                "taskId": "TSK_026",
+                "resourceId": "EMP_030",
+                "allocatedHours": 16,
+                "startDate": "2026-01-27T15:29:00Z"
+              },
+              {
+                "taskId": "TSK_027",
+                "resourceId": "EMP_030",
+                "allocatedHours": 16,
+                "startDate": "2026-01-27T15:53:00Z"
+              },
+              {
+                "taskId": "TSK_028",
+                "resourceId": "EMP_030",
+                "allocatedHours": 16,
+                "startDate": "2026-01-27T15:53:00Z"
+              },
+              {
+                "taskId": "TSK_029",
+                "resourceId": "EMP_030",
+                "allocatedHours": 16,
+                "startDate": "2026-01-28T09:57:00Z"
+              },
+              {
+                "taskId": "TSK_030",
+                "resourceId": "EMP_030",
+                "allocatedHours": 32,
+                "startDate": "2025-12-29T15:00:00Z"
+              },
+              {
+                "taskId": "TSK_031",
+                "resourceId": "EMP_030",
+                "allocatedHours": 16,
+                "startDate": "2025-12-31T16:13:00Z"
+              },
+              {
+                "taskId": "TSK_032",
+                "resourceId": "EMP_030",
+                "allocatedHours": 8,
+                "startDate": "2026-01-08T11:50:00Z"
+              },
+              {
+                "taskId": "TSK_033",
+                "resourceId": "EMP_030",
+                "allocatedHours": 16,
+                "startDate": "2026-01-08T11:34:00Z"
+              },
+              {
+                "taskId": "TSK_034",
+                "resourceId": "EMP_030",
+                "allocatedHours": 32,
+                "startDate": "2026-01-06T16:06:00Z"
+              },
+              {
+                "taskId": "TSK_035",
+                "resourceId": "EMP_030",
+                "allocatedHours": 32,
+                "startDate": "2025-12-24T10:29:00Z"
+              },
+              {
+                "taskId": "TSK_036",
+                "resourceId": "EMP_030",
+                "allocatedHours": 16,
+                "startDate": "2026-02-03T09:56:00Z"
+              },
+              {
+                "taskId": "TSK_037",
+                "resourceId": "EMP_030",
+                "allocatedHours": 16,
+                "startDate": "2026-02-03T13:55:00Z"
+              },
+              {
+                "taskId": "TSK_038",
+                "resourceId": "EMP_030",
+                "allocatedHours": 16,
+                "startDate": "2026-02-03T14:33:00Z"
+              },
+              {
+                "taskId": "TSK_039",
+                "resourceId": "EMP_030",
+                "allocatedHours": 32,
+                "startDate": "2026-02-25T10:09:00Z"
+              },
+              {
+                "taskId": "TSK_040",
+                "resourceId": "EMP_030",
+                "allocatedHours": 16,
+                "startDate": "2026-02-25T10:12:00Z"
+              },
+              {
+                "taskId": "TSK_041",
+                "resourceId": "EMP_030",
+                "allocatedHours": 32,
+                "startDate": "2026-02-25T10:20:00Z"
+              },
+              {
+                "taskId": "TSK_042",
+                "resourceId": "EMP_030",
+                "allocatedHours": 32,
+                "startDate": "2026-02-25T10:25:00Z"
+              },
+              {
+                "taskId": "TSK_043",
+                "resourceId": "EMP_030",
+                "allocatedHours": 16,
+                "startDate": "2026-03-11T16:32:00Z"
+              },
+              {
+                "taskId": "TSK_044",
+                "resourceId": "EMP_030",
+                "allocatedHours": 32,
+                "startDate": "2025-12-26T08:43:00Z"
+              },
+              {
+                "taskId": "TSK_045",
+                "resourceId": "EMP_030",
+                "allocatedHours": 32,
+                "startDate": "2025-12-29T15:09:00Z"
+              },
+              {
+                "taskId": "TSK_046",
+                "resourceId": "EMP_030",
+                "allocatedHours": 32,
+                "startDate": "2025-12-30T16:16:00Z"
+              },
+              {
+                "taskId": "TSK_047",
+                "resourceId": "EMP_030",
+                "allocatedHours": 32,
+                "startDate": "2025-12-31T17:03:00Z"
+              },
+              {
+                "taskId": "TSK_048",
+                "resourceId": "EMP_030",
+                "allocatedHours": 32,
+                "startDate": "2026-01-05T18:32:00Z"
+              },
+              {
+                "taskId": "TSK_049",
+                "resourceId": "EMP_030",
+                "allocatedHours": 32,
+                "startDate": "2026-01-08T14:59:00Z"
+              },
+              {
+                "taskId": "TSK_050",
+                "resourceId": "EMP_030",
+                "allocatedHours": 32,
+                "startDate": "2026-01-08T15:56:00Z"
+              },
+              {
+                "taskId": "TSK_051",
+                "resourceId": "EMP_030",
+                "allocatedHours": 32,
+                "startDate": "2026-01-09T14:10:00Z"
+              },
+              {
+                "taskId": "TSK_052",
+                "resourceId": "EMP_030",
+                "allocatedHours": 16,
+                "startDate": "2026-01-10T14:58:00Z"
+              },
+              {
+                "taskId": "TSK_053",
+                "resourceId": "EMP_030",
+                "allocatedHours": 32,
+                "startDate": "2026-01-12T10:05:00Z"
+              },
+              {
+                "taskId": "TSK_054",
+                "resourceId": "EMP_030",
+                "allocatedHours": 32,
+                "startDate": "2026-01-12T16:06:00Z"
+              },
+              {
+                "taskId": "TSK_055",
+                "resourceId": "EMP_030",
+                "allocatedHours": 32,
+                "startDate": "2026-01-20T10:48:00Z"
+              },
+              {
+                "taskId": "TSK_056",
+                "resourceId": "EMP_030",
+                "allocatedHours": 16,
+                "startDate": "2026-01-22T10:55:00Z"
+              }
+            ]
+          }
+        ],
+        "simulationOptions": {
+          "simulationDepth": 5,
+          "includeRiskAnalysis": true,
+          "monteCarloIterations": 1000
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/assignment/finalize",
+      "bodyFile": "t1_assignment_finalize_draft_payload.json",
+      "body": {
+        "cycleId": "CYCLE_FIN2026_PIV",
+        "selectedScenarioId": "SC_ACTUAL_PTSP_001",
+        "approvedBy": "USER_MANAGER_001",
+        "approvalNotes": "Draft generated from actual PTSP/Jira assignee data. KPI impacts use Labels as KPI mapping.",
+        "effectiveDate": "2025-08-18T00:00:00Z"
+      }
+    }
+  ],
+  "mappingNotes": {
+    "sourceFiles": {
+      "tasks": "(C.csv",
+      "resources": "PTSP_ROLES(PTSP_ROLE).csv",
+      "duplicateTaskFileIgnored": "(C (1).csv)"
+    },
+    "counts": {
+      "tasks": 56,
+      "resources": 64,
+      "assignmentsInActualScenario": 56,
+      "uniqueKpiLabelsRaw": 10,
+      "uniqueKpiCodesNormalized": 10,
+      "totalTaskKpiLinks": 90
+    },
+    "labelToKpiMapping": [
+      {
+        "rawLabel": "2025.12.TrienKhai",
+        "kpiCode": "KPI_2025_12_TRIENKHAI",
+        "kpiName": "Triển khai tháng 12/2025",
+        "taskCount": 1,
+        "taskWeightInThisKpi": 1.0
+      },
+      {
+        "rawLabel": "2026.01.Golive",
+        "kpiCode": "KPI_2026_01_GOLIVE",
+        "kpiName": "Golive tháng 01/2026",
+        "taskCount": 20,
+        "taskWeightInThisKpi": 0.05
+      },
+      {
+        "rawLabel": "2026.01.Phatsinh",
+        "kpiCode": "KPI_2026_01_PHATSINH",
+        "kpiName": "Phát sinh tháng 01/2026",
+        "taskCount": 23,
+        "taskWeightInThisKpi": 0.043478
+      },
+      {
+        "rawLabel": "2026.01.Trienkhai",
+        "kpiCode": "KPI_2026_01_TRIENKHAI",
+        "kpiName": "Triển khai tháng 01/2026",
+        "taskCount": 5,
+        "taskWeightInThisKpi": 0.2
+      },
+      {
+        "rawLabel": "2026.02.Golive",
+        "kpiCode": "KPI_2026_02_GOLIVE",
+        "kpiName": "Golive tháng 02/2026",
+        "taskCount": 18,
+        "taskWeightInThisKpi": 0.055556
+      },
+      {
+        "rawLabel": "2026.02.PhatSinh",
+        "kpiCode": "KPI_2026_02_PHATSINH",
+        "kpiName": "Phát sinh tháng 02/2026",
+        "taskCount": 2,
+        "taskWeightInThisKpi": 0.5
+      },
+      {
+        "rawLabel": "2026.02.Trienkhai",
+        "kpiCode": "KPI_2026_02_TRIENKHAI",
+        "kpiName": "Triển khai tháng 02/2026",
+        "taskCount": 4,
+        "taskWeightInThisKpi": 0.25
+      },
+      {
+        "rawLabel": "2026.03.Golive",
+        "kpiCode": "KPI_2026_03_GOLIVE",
+        "kpiName": "Golive tháng 03/2026",
+        "taskCount": 9,
+        "taskWeightInThisKpi": 0.111111
+      },
+      {
+        "rawLabel": "2026.03.Phatsinh",
+        "kpiCode": "KPI_2026_03_PHATSINH",
+        "kpiName": "Phát sinh tháng 03/2026",
+        "taskCount": 1,
+        "taskWeightInThisKpi": 1.0
+      },
+      {
+        "rawLabel": "2026.03.Trienkhai",
+        "kpiCode": "KPI_2026_03_TRIENKHAI",
+        "kpiName": "Triển khai tháng 03/2026",
+        "taskCount": 7,
+        "taskWeightInThisKpi": 0.142857
+      }
+    ],
+    "mappingRules": {
+      "taskCode": "CSV Key",
+      "taskName": "CSV Summary",
+      "deadline": "CSV Due parsed to ISO-8601; blank Due is kept as null",
+      "priority": "CSV P: Highest/High -> HIGH, Medium -> MEDIUM, Low -> LOW",
+      "estimatedHours": "Inferred because CSV has no estimate: Highest=32, High=16, Medium=8, Low=4",
+      "dependencies": "[] because source CSV has no dependency/predecessor column",
+      "requiredSkills": "Inferred from assignee role and task text keywords; Labels are not used as skill tags",
+      "kpiImpacts": "CSV Labels split by comma. Each label becomes one KPI code. For each KPI, task weights sum to 1.",
+      "resourceId": "Generated sequentially from PTSP role sheet: EMP_001, EMP_002, ...",
+      "currentLoad": "Sum of inferred estimatedHours assigned to that resource in the actual task file",
+      "scenarioAssignments": "Pseudo taskIds TSK_001...TSK_056 are generated in the same order as tasksBatch.tasks"
+    },
+    "importantWarnings": [
+      "The source task CSV contains multiple KPI labels per task; these are now mapped to multiple kpiImpacts entries.",
+      "KPI targetValue is set to 100 because each label such as 2026.01.Golive is interpreted as a completion/delivery target for that month/type.",
+      "Weights inside task.kpiImpacts are normalized per KPI, so for a KPI with N linked tasks, each task has weight 1/N.",
+      "Cycle type is set to QUARTERLY because the API enum allows DAILY/WEEKLY/MONTHLY/QUARTERLY, while the source task date range spans more than one quarter.",
+      "Use the returned taskId/resourceInternalId from your backend after POST /tasks/batch and /resources/batch if the backend requires internal IDs instead of generated pseudo IDs."
+    ]
+  }
+}
